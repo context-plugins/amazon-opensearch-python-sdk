@@ -1,0 +1,2534 @@
+from . import enums
+from .accept_inbound_connection_response import AcceptInboundConnectionResponse, AcceptInboundConnectionResponseDict
+from .accept_inbound_cross_cluster_search_connection_response import (
+    AcceptInboundCrossClusterSearchConnectionResponse,
+    AcceptInboundCrossClusterSearchConnectionResponseDict,
+)
+from .access_denied_exception import AccessDeniedException, AccessDeniedExceptionDict
+from .access_denied_exception_error import AccessDeniedExceptionError, AccessDeniedExceptionErrorDict
+from .access_policies_status import AccessPoliciesStatus, AccessPoliciesStatusDict
+from .access_policy_detail import AccessPolicyDetail, AccessPolicyDetailDict
+from .access_policy_stats import AccessPolicyStats, AccessPolicyStatsDict
+from .access_policy_summary import AccessPolicySummary, AccessPolicySummaryDict
+from .account_settings_detail import AccountSettingsDetail, AccountSettingsDetailDict
+from .add_data_source_response import AddDataSourceResponse, AddDataSourceResponseDict
+from .add_direct_query_data_source_response import (
+    AddDirectQueryDataSourceResponse,
+    AddDirectQueryDataSourceResponseDict,
+)
+from .add_replication_peer_response import AddReplicationPeerResponse, AddReplicationPeerResponseDict
+from .additional_limit import AdditionalLimit, AdditionalLimitDict
+from .advanced_options_status import AdvancedOptionsStatus, AdvancedOptionsStatusDict
+from .advanced_security_options import AdvancedSecurityOptions, AdvancedSecurityOptionsDict
+from .advanced_security_options_input import AdvancedSecurityOptionsInput, AdvancedSecurityOptionsInputDict
+from .advanced_security_options_status import AdvancedSecurityOptionsStatus, AdvancedSecurityOptionsStatusDict
+from .aiml_options_input import AimlOptionsInput, AimlOptionsInputDict
+from .aiml_options_output import AimlOptionsOutput, AimlOptionsOutputDict
+from .aiml_options_status import AimlOptionsStatus, AimlOptionsStatusDict
+from .aoss_conflict_exception import AossConflictException, AossConflictExceptionDict
+from .aoss_conflict_exception_error import AossConflictExceptionError, AossConflictExceptionErrorDict
+from .aoss_get_index_response import AossGetIndexResponse, AossGetIndexResponseDict
+from .aoss_resource_not_found_exception import AossResourceNotFoundException, AossResourceNotFoundExceptionDict
+from .aoss_resource_not_found_exception_error import (
+    AossResourceNotFoundExceptionError,
+    AossResourceNotFoundExceptionErrorDict,
+)
+from .aoss_service_quota_exceeded_exception import (
+    AossServiceQuotaExceededException,
+    AossServiceQuotaExceededExceptionDict,
+)
+from .aoss_service_quota_exceeded_exception_error import (
+    AossServiceQuotaExceededExceptionError,
+    AossServiceQuotaExceededExceptionErrorDict,
+)
+from .aoss_tag import AossTag, AossTagDict
+from .aoss_validation_exception import AossValidationException, AossValidationExceptionDict
+from .aoss_validation_exception_error import AossValidationExceptionError, AossValidationExceptionErrorDict
+from .app_config import AppConfig, AppConfigDict
+from .application_summary import ApplicationSummary, ApplicationSummaryDict
+from .associate_package_response import AssociatePackageResponse, AssociatePackageResponseDict
+from .associate_packages_response import AssociatePackagesResponse, AssociatePackagesResponseDict
+from .attach_data_source_response import AttachDataSourceResponse, AttachDataSourceResponseDict
+from .authorize_vpc_endpoint_access_response import (
+    AuthorizeVpcEndpointAccessResponse,
+    AuthorizeVpcEndpointAccessResponseDict,
+)
+from .authorized_principal import AuthorizedPrincipal, AuthorizedPrincipalDict
+from .auto_tune import AutoTune, AutoTuneDict
+from .auto_tune_details import AutoTuneDetails, AutoTuneDetailsDict
+from .auto_tune_maintenance_schedule import AutoTuneMaintenanceSchedule, AutoTuneMaintenanceScheduleDict
+from .auto_tune_options import AutoTuneOptions, AutoTuneOptionsDict
+from .auto_tune_options_input import AutoTuneOptionsInput, AutoTuneOptionsInputDict
+from .auto_tune_options_output import AutoTuneOptionsOutput, AutoTuneOptionsOutputDict
+from .auto_tune_options_status import AutoTuneOptionsStatus, AutoTuneOptionsStatusDict
+from .auto_tune_status import AutoTuneStatus, AutoTuneStatusDict
+from .automated_snapshot_pause_options import AutomatedSnapshotPauseOptions, AutomatedSnapshotPauseOptionsDict
+from .automated_snapshot_pause_options_status import (
+    AutomatedSnapshotPauseOptionsStatus,
+    AutomatedSnapshotPauseOptionsStatusDict,
+)
+from .automated_snapshot_pause_request_options import (
+    AutomatedSnapshotPauseRequestOptions,
+    AutomatedSnapshotPauseRequestOptionsDict,
+)
+from .availability_zone_info import AvailabilityZoneInfo, AvailabilityZoneInfoDict
+from .aws_domain_information import AwsDomainInformation, AwsDomainInformationDict
+from .base_exception_error import BaseExceptionError, BaseExceptionErrorDict
+from .base_exception_model import BaseExceptionModel, BaseExceptionModelDict
+from .batch_get_collection_group_request import BatchGetCollectionGroupRequest, BatchGetCollectionGroupRequestDict
+from .batch_get_collection_group_response import BatchGetCollectionGroupResponse, BatchGetCollectionGroupResponseDict
+from .batch_get_collection_request import BatchGetCollectionRequest, BatchGetCollectionRequestDict
+from .batch_get_collection_response import BatchGetCollectionResponse, BatchGetCollectionResponseDict
+from .batch_get_effective_lifecycle_policy_request import (
+    BatchGetEffectiveLifecyclePolicyRequest,
+    BatchGetEffectiveLifecyclePolicyRequestDict,
+)
+from .batch_get_effective_lifecycle_policy_response import (
+    BatchGetEffectiveLifecyclePolicyResponse,
+    BatchGetEffectiveLifecyclePolicyResponseDict,
+)
+from .batch_get_lifecycle_policy_request import BatchGetLifecyclePolicyRequest, BatchGetLifecyclePolicyRequestDict
+from .batch_get_lifecycle_policy_response import BatchGetLifecyclePolicyResponse, BatchGetLifecyclePolicyResponseDict
+from .batch_get_vpc_endpoint_request import BatchGetVpcEndpointRequest, BatchGetVpcEndpointRequestDict
+from .batch_get_vpc_endpoint_response import BatchGetVpcEndpointResponse, BatchGetVpcEndpointResponseDict
+from .buffer_options import BufferOptions, BufferOptionsDict
+from .cancel_domain_config_change_response import CancelDomainConfigChangeResponse, CancelDomainConfigChangeResponseDict
+from .cancel_elasticsearch_service_software_update_response import (
+    CancelElasticsearchServiceSoftwareUpdateResponse,
+    CancelElasticsearchServiceSoftwareUpdateResponseDict,
+)
+from .cancel_ingestion_job_request import CancelIngestionJobRequest, CancelIngestionJobRequestDict
+from .cancel_ingestion_job_response import CancelIngestionJobResponse, CancelIngestionJobResponseDict
+from .cancel_service_software_update_response import (
+    CancelServiceSoftwareUpdateResponse,
+    CancelServiceSoftwareUpdateResponseDict,
+)
+from .cancelled_change_property import CancelledChangeProperty, CancelledChangePropertyDict
+from .capability_base_request_config import CapabilityBaseRequestConfig, CapabilityBaseRequestConfigDict
+from .capability_base_response_config import CapabilityBaseResponseConfig, CapabilityBaseResponseConfigDict
+from .capability_extended_response_config import CapabilityExtendedResponseConfig, CapabilityExtendedResponseConfigDict
+from .capability_failure import CapabilityFailure, CapabilityFailureDict
+from .capacity_details import CapacityDetails, CapacityDetailsDict
+from .capacity_limits import CapacityLimits, CapacityLimitsDict
+from .category_diff_result import CategoryDiffResult, CategoryDiffResultDict
+from .change_progress_details import ChangeProgressDetails, ChangeProgressDetailsDict
+from .change_progress_stage import ChangeProgressStage, ChangeProgressStageDict
+from .change_progress_status import ChangeProgressStatus, ChangeProgressStatusDict
+from .change_progress_status_details import ChangeProgressStatusDetails, ChangeProgressStatusDetailsDict
+from .cloned_blue_green_options import ClonedBlueGreenOptions, ClonedBlueGreenOptionsDict
+from .cloned_blue_green_scheduled_action import ClonedBlueGreenScheduledAction, ClonedBlueGreenScheduledActionDict
+from .cloned_blue_green_upgrade_details import ClonedBlueGreenUpgradeDetails, ClonedBlueGreenUpgradeDetailsDict
+from .cloud_watch_direct_query_data_source import CloudWatchDirectQueryDataSource, CloudWatchDirectQueryDataSourceDict
+from .cloud_watch_log_destination import CloudWatchLogDestination, CloudWatchLogDestinationDict
+from .cluster_config import ClusterConfig, ClusterConfigDict
+from .cluster_config_status import ClusterConfigStatus, ClusterConfigStatusDict
+from .cognito_options import CognitoOptions, CognitoOptionsDict
+from .cognito_options_status import CognitoOptionsStatus, CognitoOptionsStatusDict
+from .cold_storage_options import ColdStorageOptions, ColdStorageOptionsDict
+from .collection_detail import CollectionDetail, CollectionDetailDict
+from .collection_error_detail import CollectionErrorDetail, CollectionErrorDetailDict
+from .collection_filters import CollectionFilters, CollectionFiltersDict
+from .collection_group_capacity_limits import CollectionGroupCapacityLimits, CollectionGroupCapacityLimitsDict
+from .collection_group_detail import CollectionGroupDetail, CollectionGroupDetailDict
+from .collection_group_error_detail import CollectionGroupErrorDetail, CollectionGroupErrorDetailDict
+from .collection_group_summary import CollectionGroupSummary, CollectionGroupSummaryDict
+from .collection_summary import CollectionSummary, CollectionSummaryDict
+from .compare_domain_configuration_response import (
+    CompareDomainConfigurationResponse,
+    CompareDomainConfigurationResponseDict,
+)
+from .compatible_versions_map import CompatibleVersionsMap, CompatibleVersionsMapDict
+from .conflict_exception import ConflictException, ConflictExceptionDict
+from .conflict_exception_error import ConflictExceptionError, ConflictExceptionErrorDict
+from .connection_properties import ConnectionProperties, ConnectionPropertiesDict
+from .create_access_policy_request import CreateAccessPolicyRequest, CreateAccessPolicyRequestDict
+from .create_access_policy_response import CreateAccessPolicyResponse, CreateAccessPolicyResponseDict
+from .create_application_response import CreateApplicationResponse, CreateApplicationResponseDict
+from .create_collection_detail import CreateCollectionDetail, CreateCollectionDetailDict
+from .create_collection_group_detail import CreateCollectionGroupDetail, CreateCollectionGroupDetailDict
+from .create_collection_group_request import CreateCollectionGroupRequest, CreateCollectionGroupRequestDict
+from .create_collection_group_response import CreateCollectionGroupResponse, CreateCollectionGroupResponseDict
+from .create_collection_request import CreateCollectionRequest, CreateCollectionRequestDict
+from .create_collection_response import CreateCollectionResponse, CreateCollectionResponseDict
+from .create_domain_response import CreateDomainResponse, CreateDomainResponseDict
+from .create_elasticsearch_domain_response import (
+    CreateElasticsearchDomainResponse,
+    CreateElasticsearchDomainResponseDict,
+)
+from .create_iam_identity_center_config_options import (
+    CreateIamIdentityCenterConfigOptions,
+    CreateIamIdentityCenterConfigOptionsDict,
+)
+from .create_index_request import CreateIndexRequest, CreateIndexRequestDict
+from .create_index_response import CreateIndexResponse, CreateIndexResponseDict
+from .create_ingestion_job_request import CreateIngestionJobRequest, CreateIngestionJobRequestDict
+from .create_ingestion_job_response import CreateIngestionJobResponse, CreateIngestionJobResponseDict
+from .create_ingestion_stream_request import CreateIngestionStreamRequest, CreateIngestionStreamRequestDict
+from .create_ingestion_stream_response import CreateIngestionStreamResponse, CreateIngestionStreamResponseDict
+from .create_lifecycle_policy_request import CreateLifecyclePolicyRequest, CreateLifecyclePolicyRequestDict
+from .create_lifecycle_policy_response import CreateLifecyclePolicyResponse, CreateLifecyclePolicyResponseDict
+from .create_outbound_connection_response import CreateOutboundConnectionResponse, CreateOutboundConnectionResponseDict
+from .create_outbound_cross_cluster_search_connection_response import (
+    CreateOutboundCrossClusterSearchConnectionResponse,
+    CreateOutboundCrossClusterSearchConnectionResponseDict,
+)
+from .create_package_response import CreatePackageResponse, CreatePackageResponseDict
+from .create_pipeline_endpoint_response import CreatePipelineEndpointResponse, CreatePipelineEndpointResponseDict
+from .create_pipeline_response import CreatePipelineResponse, CreatePipelineResponseDict
+from .create_security_config_request import CreateSecurityConfigRequest, CreateSecurityConfigRequestDict
+from .create_security_config_response import CreateSecurityConfigResponse, CreateSecurityConfigResponseDict
+from .create_security_policy_request import CreateSecurityPolicyRequest, CreateSecurityPolicyRequestDict
+from .create_security_policy_response import CreateSecurityPolicyResponse, CreateSecurityPolicyResponseDict
+from .create_vpc_endpoint_response import CreateVpcEndpointResponse, CreateVpcEndpointResponseDict
+from .cross_cluster_search_connection_properties import (
+    CrossClusterSearchConnectionProperties,
+    CrossClusterSearchConnectionPropertiesDict,
+)
+from .current_capacity import CurrentCapacity, CurrentCapacityDict
+from .cutover_options import CutoverOptions, CutoverOptionsDict
+from .cutover_request_options import CutoverRequestOptions, CutoverRequestOptionsDict
+from .data_source import DataSource, DataSourceDict
+from .data_source_attachment_summary import DataSourceAttachmentSummary, DataSourceAttachmentSummaryDict
+from .data_source_details import DataSourceDetails, DataSourceDetailsDict
+from .data_source_type import DataSourceType, DataSourceTypeDict
+from .delete_access_policy_request import DeleteAccessPolicyRequest, DeleteAccessPolicyRequestDict
+from .delete_collection_detail import DeleteCollectionDetail, DeleteCollectionDetailDict
+from .delete_collection_group_request import DeleteCollectionGroupRequest, DeleteCollectionGroupRequestDict
+from .delete_collection_request import DeleteCollectionRequest, DeleteCollectionRequestDict
+from .delete_collection_response import DeleteCollectionResponse, DeleteCollectionResponseDict
+from .delete_data_source_response import DeleteDataSourceResponse, DeleteDataSourceResponseDict
+from .delete_domain_response import DeleteDomainResponse, DeleteDomainResponseDict
+from .delete_elasticsearch_domain_response import (
+    DeleteElasticsearchDomainResponse,
+    DeleteElasticsearchDomainResponseDict,
+)
+from .delete_inbound_connection_response import DeleteInboundConnectionResponse, DeleteInboundConnectionResponseDict
+from .delete_inbound_cross_cluster_search_connection_response import (
+    DeleteInboundCrossClusterSearchConnectionResponse,
+    DeleteInboundCrossClusterSearchConnectionResponseDict,
+)
+from .delete_index_request import DeleteIndexRequest, DeleteIndexRequestDict
+from .delete_index_response import DeleteIndexResponse, DeleteIndexResponseDict
+from .delete_ingestion_stream_request import DeleteIngestionStreamRequest, DeleteIngestionStreamRequestDict
+from .delete_ingestion_stream_response import DeleteIngestionStreamResponse, DeleteIngestionStreamResponseDict
+from .delete_lifecycle_policy_request import DeleteLifecyclePolicyRequest, DeleteLifecyclePolicyRequestDict
+from .delete_outbound_connection_response import DeleteOutboundConnectionResponse, DeleteOutboundConnectionResponseDict
+from .delete_outbound_cross_cluster_search_connection_response import (
+    DeleteOutboundCrossClusterSearchConnectionResponse,
+    DeleteOutboundCrossClusterSearchConnectionResponseDict,
+)
+from .delete_package_response import DeletePackageResponse, DeletePackageResponseDict
+from .delete_security_config_request import DeleteSecurityConfigRequest, DeleteSecurityConfigRequestDict
+from .delete_security_policy_request import DeleteSecurityPolicyRequest, DeleteSecurityPolicyRequestDict
+from .delete_vpc_endpoint_response import DeleteVpcEndpointResponse, DeleteVpcEndpointResponseDict
+from .dependency_failure_exception import DependencyFailureException, DependencyFailureExceptionDict
+from .dependency_failure_exception_error import DependencyFailureExceptionError, DependencyFailureExceptionErrorDict
+from .deployment_strategy_options import DeploymentStrategyOptions, DeploymentStrategyOptionsDict
+from .deployment_strategy_options_status import DeploymentStrategyOptionsStatus, DeploymentStrategyOptionsStatusDict
+from .deployment_strategy_override_options import (
+    DeploymentStrategyOverrideOptions,
+    DeploymentStrategyOverrideOptionsDict,
+)
+from .deregister_capability_response import DeregisterCapabilityResponse, DeregisterCapabilityResponseDict
+from .describe_data_source_attachment_response import (
+    DescribeDataSourceAttachmentResponse,
+    DescribeDataSourceAttachmentResponseDict,
+)
+from .describe_domain_auto_tunes_response import DescribeDomainAutoTunesResponse, DescribeDomainAutoTunesResponseDict
+from .describe_domain_change_progress_response import (
+    DescribeDomainChangeProgressResponse,
+    DescribeDomainChangeProgressResponseDict,
+)
+from .describe_domain_config_response import DescribeDomainConfigResponse, DescribeDomainConfigResponseDict
+from .describe_domain_health_response import DescribeDomainHealthResponse, DescribeDomainHealthResponseDict
+from .describe_domain_nodes_response import DescribeDomainNodesResponse, DescribeDomainNodesResponseDict
+from .describe_domain_replication_response import (
+    DescribeDomainReplicationResponse,
+    DescribeDomainReplicationResponseDict,
+)
+from .describe_domain_response import DescribeDomainResponse, DescribeDomainResponseDict
+from .describe_domains_response import DescribeDomainsResponse, DescribeDomainsResponseDict
+from .describe_dry_run_progress_response import DescribeDryRunProgressResponse, DescribeDryRunProgressResponseDict
+from .describe_elasticsearch_domain_config_response import (
+    DescribeElasticsearchDomainConfigResponse,
+    DescribeElasticsearchDomainConfigResponseDict,
+)
+from .describe_elasticsearch_domain_response import (
+    DescribeElasticsearchDomainResponse,
+    DescribeElasticsearchDomainResponseDict,
+)
+from .describe_elasticsearch_domains_response import (
+    DescribeElasticsearchDomainsResponse,
+    DescribeElasticsearchDomainsResponseDict,
+)
+from .describe_elasticsearch_instance_type_limits_response import (
+    DescribeElasticsearchInstanceTypeLimitsResponse,
+    DescribeElasticsearchInstanceTypeLimitsResponseDict,
+)
+from .describe_inbound_connections_response import (
+    DescribeInboundConnectionsResponse,
+    DescribeInboundConnectionsResponseDict,
+)
+from .describe_inbound_cross_cluster_search_connections_response import (
+    DescribeInboundCrossClusterSearchConnectionsResponse,
+    DescribeInboundCrossClusterSearchConnectionsResponseDict,
+)
+from .describe_insight_details_response import DescribeInsightDetailsResponse, DescribeInsightDetailsResponseDict
+from .describe_instance_type_limits_response import (
+    DescribeInstanceTypeLimitsResponse,
+    DescribeInstanceTypeLimitsResponseDict,
+)
+from .describe_outbound_connections_response import (
+    DescribeOutboundConnectionsResponse,
+    DescribeOutboundConnectionsResponseDict,
+)
+from .describe_outbound_cross_cluster_search_connections_response import (
+    DescribeOutboundCrossClusterSearchConnectionsResponse,
+    DescribeOutboundCrossClusterSearchConnectionsResponseDict,
+)
+from .describe_packages_filter import DescribePackagesFilter, DescribePackagesFilterDict
+from .describe_packages_response import DescribePackagesResponse, DescribePackagesResponseDict
+from .describe_reserved_elasticsearch_instance_offerings_response import (
+    DescribeReservedElasticsearchInstanceOfferingsResponse,
+    DescribeReservedElasticsearchInstanceOfferingsResponseDict,
+)
+from .describe_reserved_elasticsearch_instances_response import (
+    DescribeReservedElasticsearchInstancesResponse,
+    DescribeReservedElasticsearchInstancesResponseDict,
+)
+from .describe_reserved_instance_offerings_response import (
+    DescribeReservedInstanceOfferingsResponse,
+    DescribeReservedInstanceOfferingsResponseDict,
+)
+from .describe_reserved_instances_response import (
+    DescribeReservedInstancesResponse,
+    DescribeReservedInstancesResponseDict,
+)
+from .describe_vpc_endpoints_response import DescribeVpcEndpointsResponse, DescribeVpcEndpointsResponseDict
+from .detach_data_source_response import DetachDataSourceResponse, DetachDataSourceResponseDict
+from .diff_items import DiffItems, DiffItemsDict
+from .direct_query_data_source import DirectQueryDataSource, DirectQueryDataSourceDict
+from .direct_query_data_source_type import DirectQueryDataSourceType, DirectQueryDataSourceTypeDict
+from .disabled_operation_exception import DisabledOperationException, DisabledOperationExceptionDict
+from .disabled_operation_exception_error import DisabledOperationExceptionError, DisabledOperationExceptionErrorDict
+from .dissociate_package_response import DissociatePackageResponse, DissociatePackageResponseDict
+from .dissociate_packages_response import DissociatePackagesResponse, DissociatePackagesResponseDict
+from .divergent_field import DivergentField, DivergentFieldDict
+from .divergent_item import DivergentItem, DivergentItemDict
+from .domain_config import DomainConfig, DomainConfigDict
+from .domain_endpoint_options import DomainEndpointOptions, DomainEndpointOptionsDict
+from .domain_endpoint_options_amazon_open_search_service_es_api import (
+    DomainEndpointOptionsAmazonOpenSearchServiceEsApi,
+    DomainEndpointOptionsAmazonOpenSearchServiceEsApiDict,
+)
+from .domain_endpoint_options_status import DomainEndpointOptionsStatus, DomainEndpointOptionsStatusDict
+from .domain_info import DomainInfo, DomainInfoDict
+from .domain_information import DomainInformation, DomainInformationDict
+from .domain_information_container import DomainInformationContainer, DomainInformationContainerDict
+from .domain_maintenance_details import DomainMaintenanceDetails, DomainMaintenanceDetailsDict
+from .domain_nodes_status import DomainNodesStatus, DomainNodesStatusDict
+from .domain_package_details import DomainPackageDetails, DomainPackageDetailsDict
+from .domain_status import DomainStatus, DomainStatusDict
+from .dry_run_progress_status import DryRunProgressStatus, DryRunProgressStatusDict
+from .dry_run_results import DryRunResults, DryRunResultsDict
+from .duration import Duration, DurationDict
+from .ebs_options import EbsOptions, EbsOptionsDict
+from .ebs_options_amazon_open_search_service_es_api import (
+    EbsOptionsAmazonOpenSearchServiceEsApi,
+    EbsOptionsAmazonOpenSearchServiceEsApiDict,
+)
+from .ebs_options_status import EbsOptionsStatus, EbsOptionsStatusDict
+from .effective_lifecycle_policy_detail import EffectiveLifecyclePolicyDetail, EffectiveLifecyclePolicyDetailDict
+from .effective_lifecycle_policy_error_detail import (
+    EffectiveLifecyclePolicyErrorDetail,
+    EffectiveLifecyclePolicyErrorDetailDict,
+)
+from .elasticsearch_cluster_config import ElasticsearchClusterConfig, ElasticsearchClusterConfigDict
+from .elasticsearch_cluster_config_status import ElasticsearchClusterConfigStatus, ElasticsearchClusterConfigStatusDict
+from .elasticsearch_domain_config import ElasticsearchDomainConfig, ElasticsearchDomainConfigDict
+from .elasticsearch_domain_status import ElasticsearchDomainStatus, ElasticsearchDomainStatusDict
+from .elasticsearch_version_status import ElasticsearchVersionStatus, ElasticsearchVersionStatusDict
+from .encryption_at_rest_options import EncryptionAtRestOptions, EncryptionAtRestOptionsDict
+from .encryption_at_rest_options_status import EncryptionAtRestOptionsStatus, EncryptionAtRestOptionsStatusDict
+from .encryption_config import EncryptionConfig, EncryptionConfigDict
+from .engine_mode_status import EngineModeStatus, EngineModeStatusDict
+from .environment_info import EnvironmentInfo, EnvironmentInfoDict
+from .error_details import ErrorDetails, ErrorDetailsDict
+from .es_access_policies_status import EsAccessPoliciesStatus, EsAccessPoliciesStatusDict
+from .es_additional_limit import EsAdditionalLimit, EsAdditionalLimitDict
+from .es_advanced_options_status import EsAdvancedOptionsStatus, EsAdvancedOptionsStatusDict
+from .es_advanced_security_options import EsAdvancedSecurityOptions, EsAdvancedSecurityOptionsDict
+from .es_advanced_security_options_input import EsAdvancedSecurityOptionsInput, EsAdvancedSecurityOptionsInputDict
+from .es_authorized_principal import EsAuthorizedPrincipal, EsAuthorizedPrincipalDict
+from .es_auto_tune import EsAutoTune, EsAutoTuneDict
+from .es_auto_tune_maintenance_schedule import EsAutoTuneMaintenanceSchedule, EsAutoTuneMaintenanceScheduleDict
+from .es_auto_tune_options import EsAutoTuneOptions, EsAutoTuneOptionsDict
+from .es_auto_tune_options_amazon_open_search_service_es_api import (
+    EsAutoTuneOptionsAmazonOpenSearchServiceEsApi,
+    EsAutoTuneOptionsAmazonOpenSearchServiceEsApiDict,
+)
+from .es_auto_tune_options_input import EsAutoTuneOptionsInput, EsAutoTuneOptionsInputDict
+from .es_auto_tune_options_output import EsAutoTuneOptionsOutput, EsAutoTuneOptionsOutputDict
+from .es_ccs_inbound_connection_search201511_request import (
+    EsCcsInboundConnectionSearch201511Request,
+    EsCcsInboundConnectionSearch201511RequestDict,
+)
+from .es_ccs_outbound_connection201511_request import (
+    EsCcsOutboundConnection201511Request,
+    EsCcsOutboundConnection201511RequestDict,
+)
+from .es_ccs_outbound_connection_search201511_request import (
+    EsCcsOutboundConnectionSearch201511Request,
+    EsCcsOutboundConnectionSearch201511RequestDict,
+)
+from .es_change_progress_details import EsChangeProgressDetails, EsChangeProgressDetailsDict
+from .es_cognito_options import EsCognitoOptions, EsCognitoOptionsDict
+from .es_cold_storage_options import EsColdStorageOptions, EsColdStorageOptionsDict
+from .es_compatible_versions_map import EsCompatibleVersionsMap, EsCompatibleVersionsMapDict
+from .es_describe_domain_auto_tunes_response import (
+    EsDescribeDomainAutoTunesResponse,
+    EsDescribeDomainAutoTunesResponseDict,
+)
+from .es_describe_packages_filter import EsDescribePackagesFilter, EsDescribePackagesFilterDict
+from .es_describe_packages_response import EsDescribePackagesResponse, EsDescribePackagesResponseDict
+from .es_domain201511_request import EsDomain201511Request, EsDomain201511RequestDict
+from .es_domain_authorize_vpc_endpoint_access201511_request import (
+    EsDomainAuthorizeVpcEndpointAccess201511Request,
+    EsDomainAuthorizeVpcEndpointAccess201511RequestDict,
+)
+from .es_domain_clone201511_request import EsDomainClone201511Request, EsDomainClone201511RequestDict
+from .es_domain_config201511_request import EsDomainConfig201511Request, EsDomainConfig201511RequestDict
+from .es_domain_config201511_request_amazon_open_search_service_es_api import (
+    EsDomainConfig201511RequestAmazonOpenSearchServiceEsApi,
+    EsDomainConfig201511RequestAmazonOpenSearchServiceEsApiDict,
+)
+from .es_domain_config_cancel201511_request import (
+    EsDomainConfigCancel201511Request,
+    EsDomainConfigCancel201511RequestDict,
+)
+from .es_domain_endpoint_options import EsDomainEndpointOptions, EsDomainEndpointOptionsDict
+from .es_domain_info import EsDomainInfo, EsDomainInfoDict
+from .es_domain_info201511_request import EsDomainInfo201511Request, EsDomainInfo201511RequestDict
+from .es_domain_package_details import EsDomainPackageDetails, EsDomainPackageDetailsDict
+from .es_domain_package_details_amazon_open_search_service_packages_api import (
+    EsDomainPackageDetailsAmazonOpenSearchServicePackagesApi,
+    EsDomainPackageDetailsAmazonOpenSearchServicePackagesApiDict,
+)
+from .es_domain_revoke_vpc_endpoint_access201511_request import (
+    EsDomainRevokeVpcEndpointAccess201511Request,
+    EsDomainRevokeVpcEndpointAccess201511RequestDict,
+)
+from .es_dry_run_results import EsDryRunResults, EsDryRunResultsDict
+from .es_duration import EsDuration, EsDurationDict
+from .es_ebs_options import EsEbsOptions, EsEbsOptionsDict
+from .es_encryption_at_rest_options import EsEncryptionAtRestOptions, EsEncryptionAtRestOptionsDict
+from .es_error_details import EsErrorDetails, EsErrorDetailsDict
+from .es_filter import EsFilter, EsFilterDict
+from .es_get_package_version_history_response import (
+    EsGetPackageVersionHistoryResponse,
+    EsGetPackageVersionHistoryResponseDict,
+)
+from .es_get_upgrade_history_response import EsGetUpgradeHistoryResponse, EsGetUpgradeHistoryResponseDict
+from .es_get_upgrade_status_response import EsGetUpgradeStatusResponse, EsGetUpgradeStatusResponseDict
+from .es_limits import EsLimits, EsLimitsDict
+from .es_list_domain_names_response import EsListDomainNamesResponse, EsListDomainNamesResponseDict
+from .es_list_domains_for_package_response import EsListDomainsForPackageResponse, EsListDomainsForPackageResponseDict
+from .es_list_packages_for_domain_response import EsListPackagesForDomainResponse, EsListPackagesForDomainResponseDict
+from .es_list_tags_response import EsListTagsResponse, EsListTagsResponseDict
+from .es_list_vpc_endpoint_access_response import EsListVpcEndpointAccessResponse, EsListVpcEndpointAccessResponseDict
+from .es_list_vpc_endpoints_for_domain_response import (
+    EsListVpcEndpointsForDomainResponse,
+    EsListVpcEndpointsForDomainResponseDict,
+)
+from .es_list_vpc_endpoints_response import EsListVpcEndpointsResponse, EsListVpcEndpointsResponseDict
+from .es_log_publishing_option import EsLogPublishingOption, EsLogPublishingOptionDict
+from .es_log_publishing_options_status import EsLogPublishingOptionsStatus, EsLogPublishingOptionsStatusDict
+from .es_master_user_options import EsMasterUserOptions, EsMasterUserOptionsDict
+from .es_node_to_node_encryption_options import EsNodeToNodeEncryptionOptions, EsNodeToNodeEncryptionOptionsDict
+from .es_option_status import EsOptionStatus, EsOptionStatusDict
+from .es_package_details import EsPackageDetails, EsPackageDetailsDict
+from .es_package_source import EsPackageSource, EsPackageSourceDict
+from .es_package_version_history import EsPackageVersionHistory, EsPackageVersionHistoryDict
+from .es_purchase_reserved_instance_offering201511_request import (
+    EsPurchaseReservedInstanceOffering201511Request,
+    EsPurchaseReservedInstanceOffering201511RequestDict,
+)
+from .es_saml_idp import EsSamlIdp, EsSamlIdpDict
+from .es_saml_options_input import EsSamlOptionsInput, EsSamlOptionsInputDict
+from .es_saml_options_output import EsSamlOptionsOutput, EsSamlOptionsOutputDict
+from .es_service_software_options import EsServiceSoftwareOptions, EsServiceSoftwareOptionsDict
+from .es_service_software_update_cancel201511_request import (
+    EsServiceSoftwareUpdateCancel201511Request,
+    EsServiceSoftwareUpdateCancel201511RequestDict,
+)
+from .es_service_software_update_start201511_request import (
+    EsServiceSoftwareUpdateStart201511Request,
+    EsServiceSoftwareUpdateStart201511RequestDict,
+)
+from .es_snapshot_options import EsSnapshotOptions, EsSnapshotOptionsDict
+from .es_storage_type import EsStorageType, EsStorageTypeDict
+from .es_storage_type_limit import EsStorageTypeLimit, EsStorageTypeLimitDict
+from .es_tag import EsTag, EsTagDict
+from .es_upgrade_domain201511_request import EsUpgradeDomain201511Request, EsUpgradeDomain201511RequestDict
+from .es_upgrade_history import EsUpgradeHistory, EsUpgradeHistoryDict
+from .es_upgrade_step_item import EsUpgradeStepItem, EsUpgradeStepItemDict
+from .es_vpc_derived_info import EsVpcDerivedInfo, EsVpcDerivedInfoDict
+from .es_vpc_endpoints201511_request import EsVpcEndpoints201511Request, EsVpcEndpoints201511RequestDict
+from .es_vpc_endpoints_describe201511_request import (
+    EsVpcEndpointsDescribe201511Request,
+    EsVpcEndpointsDescribe201511RequestDict,
+)
+from .es_vpc_endpoints_update201511_request import (
+    EsVpcEndpointsUpdate201511Request,
+    EsVpcEndpointsUpdate201511RequestDict,
+)
+from .es_vpc_options import EsVpcOptions, EsVpcOptionsDict
+from .es_zone_awareness_config import EsZoneAwarenessConfig, EsZoneAwarenessConfigDict
+from .export_options import ExportOptions, ExportOptionsDict
+from .failover_replication_response import FailoverReplicationResponse, FailoverReplicationResponseDict
+from .filter import Filter, FilterDict
+from .fips_endpoints import FipsEndpoints, FipsEndpointsDict
+from .get_access_policy_request import GetAccessPolicyRequest, GetAccessPolicyRequestDict
+from .get_access_policy_response import GetAccessPolicyResponse, GetAccessPolicyResponseDict
+from .get_account_settings_response import GetAccountSettingsResponse, GetAccountSettingsResponseDict
+from .get_application_response import GetApplicationResponse, GetApplicationResponseDict
+from .get_capability_response import GetCapabilityResponse, GetCapabilityResponseDict
+from .get_compatible_elasticsearch_versions_response import (
+    GetCompatibleElasticsearchVersionsResponse,
+    GetCompatibleElasticsearchVersionsResponseDict,
+)
+from .get_compatible_versions_response import GetCompatibleVersionsResponse, GetCompatibleVersionsResponseDict
+from .get_data_source_response import GetDataSourceResponse, GetDataSourceResponseDict
+from .get_default_application_setting_response import (
+    GetDefaultApplicationSettingResponse,
+    GetDefaultApplicationSettingResponseDict,
+)
+from .get_direct_query_data_source_response import (
+    GetDirectQueryDataSourceResponse,
+    GetDirectQueryDataSourceResponseDict,
+)
+from .get_domain_maintenance_status_response import (
+    GetDomainMaintenanceStatusResponse,
+    GetDomainMaintenanceStatusResponseDict,
+)
+from .get_index_request import GetIndexRequest, GetIndexRequestDict
+from .get_index_response import GetIndexResponse, GetIndexResponseDict
+from .get_ingestion_job_request import GetIngestionJobRequest, GetIngestionJobRequestDict
+from .get_ingestion_job_response import GetIngestionJobResponse, GetIngestionJobResponseDict
+from .get_ingestion_stream_request import GetIngestionStreamRequest, GetIngestionStreamRequestDict
+from .get_ingestion_stream_response import GetIngestionStreamResponse, GetIngestionStreamResponseDict
+from .get_migration_response import GetMigrationResponse, GetMigrationResponseDict
+from .get_package_version_history_response import GetPackageVersionHistoryResponse, GetPackageVersionHistoryResponseDict
+from .get_pipeline_blueprint_response import GetPipelineBlueprintResponse, GetPipelineBlueprintResponseDict
+from .get_pipeline_change_progress_response import (
+    GetPipelineChangeProgressResponse,
+    GetPipelineChangeProgressResponseDict,
+)
+from .get_pipeline_response import GetPipelineResponse, GetPipelineResponseDict
+from .get_policies_stats_response import GetPoliciesStatsResponse, GetPoliciesStatsResponseDict
+from .get_resource_policy_response import GetResourcePolicyResponse, GetResourcePolicyResponseDict
+from .get_security_config_request import GetSecurityConfigRequest, GetSecurityConfigRequestDict
+from .get_security_config_response import GetSecurityConfigResponse, GetSecurityConfigResponseDict
+from .get_security_policy_request import GetSecurityPolicyRequest, GetSecurityPolicyRequestDict
+from .get_security_policy_response import GetSecurityPolicyResponse, GetSecurityPolicyResponseDict
+from .get_upgrade_history_response import GetUpgradeHistoryResponse, GetUpgradeHistoryResponseDict
+from .get_upgrade_status_response import GetUpgradeStatusResponse, GetUpgradeStatusResponseDict
+from .iam_federation_config_options import IamFederationConfigOptions, IamFederationConfigOptionsDict
+from .iam_federation_options_input import IamFederationOptionsInput, IamFederationOptionsInputDict
+from .iam_federation_options_output import IamFederationOptionsOutput, IamFederationOptionsOutputDict
+from .iam_identity_center_config_options import IamIdentityCenterConfigOptions, IamIdentityCenterConfigOptionsDict
+from .iam_identity_center_options import IamIdentityCenterOptions, IamIdentityCenterOptionsDict
+from .iam_identity_center_options_input import IamIdentityCenterOptionsInput, IamIdentityCenterOptionsInputDict
+from .identity_center_options import IdentityCenterOptions, IdentityCenterOptionsDict
+from .identity_center_options_input import IdentityCenterOptionsInput, IdentityCenterOptionsInputDict
+from .identity_center_options_status import IdentityCenterOptionsStatus, IdentityCenterOptionsStatusDict
+from .inbound_connection import InboundConnection, InboundConnectionDict
+from .inbound_connection_status import InboundConnectionStatus, InboundConnectionStatusDict
+from .inbound_cross_cluster_search_connection import (
+    InboundCrossClusterSearchConnection,
+    InboundCrossClusterSearchConnectionDict,
+)
+from .inbound_cross_cluster_search_connection_status import (
+    InboundCrossClusterSearchConnectionStatus,
+    InboundCrossClusterSearchConnectionStatusDict,
+)
+from .inbound_cross_cluster_search_connection_status_amazon_open_search_service_operations_api import (
+    InboundCrossClusterSearchConnectionStatusAmazonOpenSearchServiceOperationsApi,
+    InboundCrossClusterSearchConnectionStatusAmazonOpenSearchServiceOperationsApiDict,
+)
+from .ingestion_alert import IngestionAlert, IngestionAlertDict
+from .ingestion_failure_reason import IngestionFailureReason, IngestionFailureReasonDict
+from .ingestion_job_detail import IngestionJobDetail, IngestionJobDetailDict
+from .ingestion_job_s3_source import IngestionJobS3Source, IngestionJobS3SourceDict
+from .ingestion_job_source import IngestionJobSource, IngestionJobSourceDict
+from .ingestion_job_summary import IngestionJobSummary, IngestionJobSummaryDict
+from .ingestion_statistics import IngestionStatistics, IngestionStatisticsDict
+from .ingestion_stream_detail import IngestionStreamDetail, IngestionStreamDetailDict
+from .ingestion_stream_s3_source import IngestionStreamS3Source, IngestionStreamS3SourceDict
+from .ingestion_stream_source import IngestionStreamSource, IngestionStreamSourceDict
+from .ingestion_stream_summary import IngestionStreamSummary, IngestionStreamSummaryDict
+from .insight import Insight, InsightDict
+from .insight_entity import InsightEntity, InsightEntityDict
+from .insight_feedback_entity import InsightFeedbackEntity, InsightFeedbackEntityDict
+from .insight_feedback_response import InsightFeedbackResponse, InsightFeedbackResponseDict
+from .insight_field import InsightField, InsightFieldDict
+from .insight_time_range import InsightTimeRange, InsightTimeRangeDict
+from .instance_count_limits import InstanceCountLimits, InstanceCountLimitsDict
+from .instance_limits import InstanceLimits, InstanceLimitsDict
+from .instance_type_details import InstanceTypeDetails, InstanceTypeDetailsDict
+from .internal_exception import InternalException, InternalExceptionDict
+from .internal_exception_error import InternalExceptionError, InternalExceptionErrorDict
+from .internal_server_exception import InternalServerException, InternalServerExceptionDict
+from .internal_server_exception_error import InternalServerExceptionError, InternalServerExceptionErrorDict
+from .invalid_pagination_token_exception import InvalidPaginationTokenException, InvalidPaginationTokenExceptionDict
+from .invalid_pagination_token_exception_error import (
+    InvalidPaginationTokenExceptionError,
+    InvalidPaginationTokenExceptionErrorDict,
+)
+from .invalid_type_exception import InvalidTypeException, InvalidTypeExceptionDict
+from .invalid_type_exception_error import InvalidTypeExceptionError, InvalidTypeExceptionErrorDict
+from .ip_address_type_status import IpAddressTypeStatus, IpAddressTypeStatusDict
+from .jwt_options_input import JwtOptionsInput, JwtOptionsInputDict
+from .jwt_options_output import JwtOptionsOutput, JwtOptionsOutputDict
+from .key_store_access_option import KeyStoreAccessOption, KeyStoreAccessOptionDict
+from .lifecycle_policy_detail import LifecyclePolicyDetail, LifecyclePolicyDetailDict
+from .lifecycle_policy_error_detail import LifecyclePolicyErrorDetail, LifecyclePolicyErrorDetailDict
+from .lifecycle_policy_identifier import LifecyclePolicyIdentifier, LifecyclePolicyIdentifierDict
+from .lifecycle_policy_resource_identifier import (
+    LifecyclePolicyResourceIdentifier,
+    LifecyclePolicyResourceIdentifierDict,
+)
+from .lifecycle_policy_stats import LifecyclePolicyStats, LifecyclePolicyStatsDict
+from .lifecycle_policy_summary import LifecyclePolicySummary, LifecyclePolicySummaryDict
+from .limit_exceeded_exception import LimitExceededException, LimitExceededExceptionDict
+from .limit_exceeded_exception_error import LimitExceededExceptionError, LimitExceededExceptionErrorDict
+from .limits import Limits, LimitsDict
+from .list_access_policies_request import ListAccessPoliciesRequest, ListAccessPoliciesRequestDict
+from .list_access_policies_response import ListAccessPoliciesResponse, ListAccessPoliciesResponseDict
+from .list_applications_response import ListApplicationsResponse, ListApplicationsResponseDict
+from .list_collection_groups_request import ListCollectionGroupsRequest, ListCollectionGroupsRequestDict
+from .list_collection_groups_response import ListCollectionGroupsResponse, ListCollectionGroupsResponseDict
+from .list_collections_request import ListCollectionsRequest, ListCollectionsRequestDict
+from .list_collections_response import ListCollectionsResponse, ListCollectionsResponseDict
+from .list_data_source_attachments_response import (
+    ListDataSourceAttachmentsResponse,
+    ListDataSourceAttachmentsResponseDict,
+)
+from .list_data_sources_response import ListDataSourcesResponse, ListDataSourcesResponseDict
+from .list_direct_query_data_sources_response import (
+    ListDirectQueryDataSourcesResponse,
+    ListDirectQueryDataSourcesResponseDict,
+)
+from .list_domain_maintenances_response import ListDomainMaintenancesResponse, ListDomainMaintenancesResponseDict
+from .list_domain_names_response import ListDomainNamesResponse, ListDomainNamesResponseDict
+from .list_domains_for_package_response import ListDomainsForPackageResponse, ListDomainsForPackageResponseDict
+from .list_elasticsearch_instance_types_response import (
+    ListElasticsearchInstanceTypesResponse,
+    ListElasticsearchInstanceTypesResponseDict,
+)
+from .list_elasticsearch_versions_response import (
+    ListElasticsearchVersionsResponse,
+    ListElasticsearchVersionsResponseDict,
+)
+from .list_ingestion_jobs_request import ListIngestionJobsRequest, ListIngestionJobsRequestDict
+from .list_ingestion_jobs_response import ListIngestionJobsResponse, ListIngestionJobsResponseDict
+from .list_ingestion_streams_request import ListIngestionStreamsRequest, ListIngestionStreamsRequestDict
+from .list_ingestion_streams_response import ListIngestionStreamsResponse, ListIngestionStreamsResponseDict
+from .list_insights_response import ListInsightsResponse, ListInsightsResponseDict
+from .list_instance_type_details_response import ListInstanceTypeDetailsResponse, ListInstanceTypeDetailsResponseDict
+from .list_lifecycle_policies_request import ListLifecyclePoliciesRequest, ListLifecyclePoliciesRequestDict
+from .list_lifecycle_policies_response import ListLifecyclePoliciesResponse, ListLifecyclePoliciesResponseDict
+from .list_migrations_response import ListMigrationsResponse, ListMigrationsResponseDict
+from .list_packages_for_domain_response import ListPackagesForDomainResponse, ListPackagesForDomainResponseDict
+from .list_pipeline_blueprints_response import ListPipelineBlueprintsResponse, ListPipelineBlueprintsResponseDict
+from .list_pipeline_endpoint_connections_response import (
+    ListPipelineEndpointConnectionsResponse,
+    ListPipelineEndpointConnectionsResponseDict,
+)
+from .list_pipeline_endpoints_response import ListPipelineEndpointsResponse, ListPipelineEndpointsResponseDict
+from .list_pipelines_response import ListPipelinesResponse, ListPipelinesResponseDict
+from .list_scheduled_actions_response import ListScheduledActionsResponse, ListScheduledActionsResponseDict
+from .list_security_configs_request import ListSecurityConfigsRequest, ListSecurityConfigsRequestDict
+from .list_security_configs_response import ListSecurityConfigsResponse, ListSecurityConfigsResponseDict
+from .list_security_policies_request import ListSecurityPoliciesRequest, ListSecurityPoliciesRequestDict
+from .list_security_policies_response import ListSecurityPoliciesResponse, ListSecurityPoliciesResponseDict
+from .list_tags_for_resource_request import ListTagsForResourceRequest, ListTagsForResourceRequestDict
+from .list_tags_for_resource_response import ListTagsForResourceResponse, ListTagsForResourceResponseDict
+from .list_tags_response import ListTagsResponse, ListTagsResponseDict
+from .list_versions_response import ListVersionsResponse, ListVersionsResponseDict
+from .list_vpc_endpoint_access_response import ListVpcEndpointAccessResponse, ListVpcEndpointAccessResponseDict
+from .list_vpc_endpoints_for_domain_response import (
+    ListVpcEndpointsForDomainResponse,
+    ListVpcEndpointsForDomainResponseDict,
+)
+from .list_vpc_endpoints_response import ListVpcEndpointsResponse, ListVpcEndpointsResponseDict
+from .log_publishing_option import LogPublishingOption, LogPublishingOptionDict
+from .log_publishing_options import LogPublishingOptions, LogPublishingOptionsDict
+from .log_publishing_options_status import LogPublishingOptionsStatus, LogPublishingOptionsStatusDict
+from .master_user_options import MasterUserOptions, MasterUserOptionsDict
+from .migration_error import MigrationError, MigrationErrorDict
+from .migration_options import MigrationOptions, MigrationOptionsDict
+from .migration_source import MigrationSource, MigrationSourceDict
+from .migration_summary import MigrationSummary, MigrationSummaryDict
+from .migration_workspace import MigrationWorkspace, MigrationWorkspaceDict
+from .modifying_properties import ModifyingProperties, ModifyingPropertiesDict
+from .natural_language_query_generation_options_input import (
+    NaturalLanguageQueryGenerationOptionsInput,
+    NaturalLanguageQueryGenerationOptionsInputDict,
+)
+from .natural_language_query_generation_options_output import (
+    NaturalLanguageQueryGenerationOptionsOutput,
+    NaturalLanguageQueryGenerationOptionsOutputDict,
+)
+from .node_config import NodeConfig, NodeConfigDict
+from .node_option import NodeOption, NodeOptionDict
+from .node_to_node_encryption_options import NodeToNodeEncryptionOptions, NodeToNodeEncryptionOptionsDict
+from .node_to_node_encryption_options_status import (
+    NodeToNodeEncryptionOptionsStatus,
+    NodeToNodeEncryptionOptionsStatusDict,
+)
+from .ocu_limit_exceeded_exception import OcuLimitExceededException, OcuLimitExceededExceptionDict
+from .ocu_limit_exceeded_exception_error import OcuLimitExceededExceptionError, OcuLimitExceededExceptionErrorDict
+from .off_peak_window import OffPeakWindow, OffPeakWindowDict
+from .off_peak_window_options import OffPeakWindowOptions, OffPeakWindowOptionsDict
+from .off_peak_window_options_status import OffPeakWindowOptionsStatus, OffPeakWindowOptionsStatusDict
+from .opensearch_app_migrations202111_request import (
+    OpensearchAppMigrations202111Request,
+    OpensearchAppMigrations202111RequestDict,
+)
+from .opensearch_application202111_request import (
+    OpensearchApplication202111Request,
+    OpensearchApplication202111RequestDict,
+)
+from .opensearch_application202111_request_update_application import (
+    OpensearchApplication202111RequestUpdateApplication,
+    OpensearchApplication202111RequestUpdateApplicationDict,
+)
+from .opensearch_application_attach_data_source202111_request import (
+    OpensearchApplicationAttachDataSource202111Request,
+    OpensearchApplicationAttachDataSource202111RequestDict,
+)
+from .opensearch_application_capability_register202111_request import (
+    OpensearchApplicationCapabilityRegister202111Request,
+    OpensearchApplicationCapabilityRegister202111RequestDict,
+)
+from .opensearch_application_describe_data_source_attachment202111_request import (
+    OpensearchApplicationDescribeDataSourceAttachment202111Request,
+    OpensearchApplicationDescribeDataSourceAttachment202111RequestDict,
+)
+from .opensearch_application_detach_data_source202111_request import (
+    OpensearchApplicationDetachDataSource202111Request,
+    OpensearchApplicationDetachDataSource202111RequestDict,
+)
+from .opensearch_application_list_data_source_attachments202111_request import (
+    OpensearchApplicationListDataSourceAttachments202111Request,
+    OpensearchApplicationListDataSourceAttachments202111RequestDict,
+)
+from .opensearch_cc_inbound_connection_search202111_request import (
+    OpensearchCcInboundConnectionSearch202111Request,
+    OpensearchCcInboundConnectionSearch202111RequestDict,
+)
+from .opensearch_cc_outbound_connection202111_request import (
+    OpensearchCcOutboundConnection202111Request,
+    OpensearchCcOutboundConnection202111RequestDict,
+)
+from .opensearch_cc_outbound_connection_search202111_request import (
+    OpensearchCcOutboundConnectionSearch202111Request,
+    OpensearchCcOutboundConnectionSearch202111RequestDict,
+)
+from .opensearch_compare_domain_configuration202111_request import (
+    OpensearchCompareDomainConfiguration202111Request,
+    OpensearchCompareDomainConfiguration202111RequestDict,
+)
+from .opensearch_default_application_setting202111_request import (
+    OpensearchDefaultApplicationSetting202111Request,
+    OpensearchDefaultApplicationSetting202111RequestDict,
+)
+from .opensearch_direct_query_data_source202111_request import (
+    OpensearchDirectQueryDataSource202111Request,
+    OpensearchDirectQueryDataSource202111RequestDict,
+)
+from .opensearch_direct_query_data_source202111_request_update_direct_query_data_source import (
+    OpensearchDirectQueryDataSource202111RequestUpdateDirectQueryDataSource,
+    OpensearchDirectQueryDataSource202111RequestUpdateDirectQueryDataSourceDict,
+)
+from .opensearch_domain202111_request import OpensearchDomain202111Request, OpensearchDomain202111RequestDict
+from .opensearch_domain_authorize_vpc_endpoint_access202111_request import (
+    OpensearchDomainAuthorizeVpcEndpointAccess202111Request,
+    OpensearchDomainAuthorizeVpcEndpointAccess202111RequestDict,
+)
+from .opensearch_domain_clone202111_request import (
+    OpensearchDomainClone202111Request,
+    OpensearchDomainClone202111RequestDict,
+)
+from .opensearch_domain_config202111_request import (
+    OpensearchDomainConfig202111Request,
+    OpensearchDomainConfig202111RequestDict,
+)
+from .opensearch_domain_config_cancel202111_request import (
+    OpensearchDomainConfigCancel202111Request,
+    OpensearchDomainConfigCancel202111RequestDict,
+)
+from .opensearch_domain_data_source202111_request import (
+    OpensearchDomainDataSource202111Request,
+    OpensearchDomainDataSource202111RequestDict,
+)
+from .opensearch_domain_data_source202111_request_update_data_source import (
+    OpensearchDomainDataSource202111RequestUpdateDataSource,
+    OpensearchDomainDataSource202111RequestUpdateDataSourceDict,
+)
+from .opensearch_domain_domain_maintenance202111_request import (
+    OpensearchDomainDomainMaintenance202111Request,
+    OpensearchDomainDomainMaintenance202111RequestDict,
+)
+from .opensearch_domain_index202111_request import (
+    OpensearchDomainIndex202111Request,
+    OpensearchDomainIndex202111RequestDict,
+)
+from .opensearch_domain_index202111_request_update_index import (
+    OpensearchDomainIndex202111RequestUpdateIndex,
+    OpensearchDomainIndex202111RequestUpdateIndexDict,
+)
+from .opensearch_domain_info202111_request import (
+    OpensearchDomainInfo202111Request,
+    OpensearchDomainInfo202111RequestDict,
+)
+from .opensearch_domain_replication_add_peer202111_request import (
+    OpensearchDomainReplicationAddPeer202111Request,
+    OpensearchDomainReplicationAddPeer202111RequestDict,
+)
+from .opensearch_domain_replication_failover202111_request import (
+    OpensearchDomainReplicationFailover202111Request,
+    OpensearchDomainReplicationFailover202111RequestDict,
+)
+from .opensearch_domain_replication_remove_peer202111_request import (
+    OpensearchDomainReplicationRemovePeer202111Request,
+    OpensearchDomainReplicationRemovePeer202111RequestDict,
+)
+from .opensearch_domain_replication_switchover202111_request import (
+    OpensearchDomainReplicationSwitchover202111Request,
+    OpensearchDomainReplicationSwitchover202111RequestDict,
+)
+from .opensearch_domain_revoke_vpc_endpoint_access202111_request import (
+    OpensearchDomainRevokeVpcEndpointAccess202111Request,
+    OpensearchDomainRevokeVpcEndpointAccess202111RequestDict,
+)
+from .opensearch_domain_scheduled_action_update202111_request import (
+    OpensearchDomainScheduledActionUpdate202111Request,
+    OpensearchDomainScheduledActionUpdate202111RequestDict,
+)
+from .opensearch_insight_details202111_request import (
+    OpensearchInsightDetails202111Request,
+    OpensearchInsightDetails202111RequestDict,
+)
+from .opensearch_insight_feedback202111_request import (
+    OpensearchInsightFeedback202111Request,
+    OpensearchInsightFeedback202111RequestDict,
+)
+from .opensearch_insights202111_request import OpensearchInsights202111Request, OpensearchInsights202111RequestDict
+from .opensearch_purchase_reserved_instance_offering202111_request import (
+    OpensearchPurchaseReservedInstanceOffering202111Request,
+    OpensearchPurchaseReservedInstanceOffering202111RequestDict,
+)
+from .opensearch_service_software_update_cancel202111_request import (
+    OpensearchServiceSoftwareUpdateCancel202111Request,
+    OpensearchServiceSoftwareUpdateCancel202111RequestDict,
+)
+from .opensearch_service_software_update_rollback202111_request import (
+    OpensearchServiceSoftwareUpdateRollback202111Request,
+    OpensearchServiceSoftwareUpdateRollback202111RequestDict,
+)
+from .opensearch_service_software_update_start202111_request import (
+    OpensearchServiceSoftwareUpdateStart202111Request,
+    OpensearchServiceSoftwareUpdateStart202111RequestDict,
+)
+from .opensearch_upgrade_domain202111_request import (
+    OpensearchUpgradeDomain202111Request,
+    OpensearchUpgradeDomain202111RequestDict,
+)
+from .opensearch_vpc_endpoints202111_request import (
+    OpensearchVpcEndpoints202111Request,
+    OpensearchVpcEndpoints202111RequestDict,
+)
+from .opensearch_vpc_endpoints_describe202111_request import (
+    OpensearchVpcEndpointsDescribe202111Request,
+    OpensearchVpcEndpointsDescribe202111RequestDict,
+)
+from .opensearch_vpc_endpoints_update202111_request import (
+    OpensearchVpcEndpointsUpdate202111Request,
+    OpensearchVpcEndpointsUpdate202111RequestDict,
+)
+from .option_status import OptionStatus, OptionStatusDict
+from .osis_access_denied_exception import OsisAccessDeniedException, OsisAccessDeniedExceptionDict
+from .osis_access_denied_exception_error import OsisAccessDeniedExceptionError, OsisAccessDeniedExceptionErrorDict
+from .osis_change_progress_stage import OsisChangeProgressStage, OsisChangeProgressStageDict
+from .osis_conflict_exception import OsisConflictException, OsisConflictExceptionDict
+from .osis_conflict_exception_error import OsisConflictExceptionError, OsisConflictExceptionErrorDict
+from .osis_create_pipeline202211_request import OsisCreatePipeline202211Request, OsisCreatePipeline202211RequestDict
+from .osis_create_pipeline_endpoint202211_request import (
+    OsisCreatePipelineEndpoint202211Request,
+    OsisCreatePipelineEndpoint202211RequestDict,
+)
+from .osis_disabled_operation_exception import OsisDisabledOperationException, OsisDisabledOperationExceptionDict
+from .osis_disabled_operation_exception_error import (
+    OsisDisabledOperationExceptionError,
+    OsisDisabledOperationExceptionErrorDict,
+)
+from .osis_encryption_at_rest_options import OsisEncryptionAtRestOptions, OsisEncryptionAtRestOptionsDict
+from .osis_internal_exception import OsisInternalException, OsisInternalExceptionDict
+from .osis_internal_exception_error import OsisInternalExceptionError, OsisInternalExceptionErrorDict
+from .osis_invalid_pagination_token_exception import (
+    OsisInvalidPaginationTokenException,
+    OsisInvalidPaginationTokenExceptionDict,
+)
+from .osis_invalid_pagination_token_exception_error import (
+    OsisInvalidPaginationTokenExceptionError,
+    OsisInvalidPaginationTokenExceptionErrorDict,
+)
+from .osis_list_tags_for_resource_response import OsisListTagsForResourceResponse, OsisListTagsForResourceResponseDict
+from .osis_resource_not_found_exception import OsisResourceNotFoundException, OsisResourceNotFoundExceptionDict
+from .osis_resource_not_found_exception_error import (
+    OsisResourceNotFoundExceptionError,
+    OsisResourceNotFoundExceptionErrorDict,
+)
+from .osis_resource_policy202211_request import OsisResourcePolicy202211Request, OsisResourcePolicy202211RequestDict
+from .osis_revoke_pipeline_endpoint_connections202211_request import (
+    OsisRevokePipelineEndpointConnections202211Request,
+    OsisRevokePipelineEndpointConnections202211RequestDict,
+)
+from .osis_tag import OsisTag, OsisTagDict
+from .osis_tag_resource202211_request import OsisTagResource202211Request, OsisTagResource202211RequestDict
+from .osis_untag_resource202211_request import OsisUntagResource202211Request, OsisUntagResource202211RequestDict
+from .osis_update_pipeline202211_request import OsisUpdatePipeline202211Request, OsisUpdatePipeline202211RequestDict
+from .osis_validate_pipeline202211_request import (
+    OsisValidatePipeline202211Request,
+    OsisValidatePipeline202211RequestDict,
+)
+from .osis_validation_exception import OsisValidationException, OsisValidationExceptionDict
+from .osis_validation_exception_error import OsisValidationExceptionError, OsisValidationExceptionErrorDict
+from .osis_vpc_endpoint import OsisVpcEndpoint, OsisVpcEndpointDict
+from .outbound_connection import OutboundConnection, OutboundConnectionDict
+from .outbound_connection_status import OutboundConnectionStatus, OutboundConnectionStatusDict
+from .outbound_cross_cluster_search_connection import (
+    OutboundCrossClusterSearchConnection,
+    OutboundCrossClusterSearchConnectionDict,
+)
+from .outbound_cross_cluster_search_connection_status import (
+    OutboundCrossClusterSearchConnectionStatus,
+    OutboundCrossClusterSearchConnectionStatusDict,
+)
+from .package_association_configuration import PackageAssociationConfiguration, PackageAssociationConfigurationDict
+from .package_configuration import PackageConfiguration, PackageConfigurationDict
+from .package_details import PackageDetails, PackageDetailsDict
+from .package_details_for_association import PackageDetailsForAssociation, PackageDetailsForAssociationDict
+from .package_encryption_options import PackageEncryptionOptions, PackageEncryptionOptionsDict
+from .package_source import PackageSource, PackageSourceDict
+from .package_vending_options import PackageVendingOptions, PackageVendingOptionsDict
+from .package_version_history import PackageVersionHistory, PackageVersionHistoryDict
+from .packages201511_request import Packages201511Request, Packages201511RequestDict
+from .packages202111_request import Packages202111Request, Packages202111RequestDict
+from .packages_associate202111_request import PackagesAssociate202111Request, PackagesAssociate202111RequestDict
+from .packages_associate_multiple202111_request import (
+    PackagesAssociateMultiple202111Request,
+    PackagesAssociateMultiple202111RequestDict,
+)
+from .packages_describe201511_request import PackagesDescribe201511Request, PackagesDescribe201511RequestDict
+from .packages_describe202111_request import PackagesDescribe202111Request, PackagesDescribe202111RequestDict
+from .packages_dissociate_multiple202111_request import (
+    PackagesDissociateMultiple202111Request,
+    PackagesDissociateMultiple202111RequestDict,
+)
+from .packages_update201511_request import PackagesUpdate201511Request, PackagesUpdate201511RequestDict
+from .packages_update202111_request import PackagesUpdate202111Request, PackagesUpdate202111RequestDict
+from .packages_update_scope202111_request import PackagesUpdateScope202111Request, PackagesUpdateScope202111RequestDict
+from .pipeline import Pipeline, PipelineDict
+from .pipeline_blueprint import PipelineBlueprint, PipelineBlueprintDict
+from .pipeline_blueprint_summary import PipelineBlueprintSummary, PipelineBlueprintSummaryDict
+from .pipeline_destination import PipelineDestination, PipelineDestinationDict
+from .pipeline_endpoint import PipelineEndpoint, PipelineEndpointDict
+from .pipeline_endpoint_connection import PipelineEndpointConnection, PipelineEndpointConnectionDict
+from .pipeline_endpoint_vpc_options import PipelineEndpointVpcOptions, PipelineEndpointVpcOptionsDict
+from .pipeline_status_reason import PipelineStatusReason, PipelineStatusReasonDict
+from .pipeline_summary import PipelineSummary, PipelineSummaryDict
+from .plugin_properties import PluginProperties, PluginPropertiesDict
+from .prometheus_direct_query_data_source import PrometheusDirectQueryDataSource, PrometheusDirectQueryDataSourceDict
+from .purchase_reserved_elasticsearch_instance_offering_response import (
+    PurchaseReservedElasticsearchInstanceOfferingResponse,
+    PurchaseReservedElasticsearchInstanceOfferingResponseDict,
+)
+from .purchase_reserved_instance_offering_response import (
+    PurchaseReservedInstanceOfferingResponse,
+    PurchaseReservedInstanceOfferingResponseDict,
+)
+from .put_default_application_setting_response import (
+    PutDefaultApplicationSettingResponse,
+    PutDefaultApplicationSettingResponseDict,
+)
+from .put_resource_policy_response import PutResourcePolicyResponse, PutResourcePolicyResponseDict
+from .recurring_charge import RecurringCharge, RecurringChargeDict
+from .register_capability_response import RegisterCapabilityResponse, RegisterCapabilityResponseDict
+from .reject_inbound_connection_response import RejectInboundConnectionResponse, RejectInboundConnectionResponseDict
+from .reject_inbound_cross_cluster_search_connection_response import (
+    RejectInboundCrossClusterSearchConnectionResponse,
+    RejectInboundCrossClusterSearchConnectionResponseDict,
+)
+from .remove_replication_peer_response import RemoveReplicationPeerResponse, RemoveReplicationPeerResponseDict
+from .replication_peer import ReplicationPeer, ReplicationPeerDict
+from .reserved_elasticsearch_instance import ReservedElasticsearchInstance, ReservedElasticsearchInstanceDict
+from .reserved_elasticsearch_instance_offering import (
+    ReservedElasticsearchInstanceOffering,
+    ReservedElasticsearchInstanceOfferingDict,
+)
+from .reserved_instance import ReservedInstance, ReservedInstanceDict
+from .reserved_instance_offering import ReservedInstanceOffering, ReservedInstanceOfferingDict
+from .resource_not_found_exception import ResourceNotFoundException, ResourceNotFoundExceptionDict
+from .resource_not_found_exception_error import ResourceNotFoundExceptionError, ResourceNotFoundExceptionErrorDict
+from .retention_options import RetentionOptions, RetentionOptionsDict
+from .revoke_pipeline_endpoint_connections_response import (
+    RevokePipelineEndpointConnectionsResponse,
+    RevokePipelineEndpointConnectionsResponseDict,
+)
+from .rollback_service_software_options import RollbackServiceSoftwareOptions, RollbackServiceSoftwareOptionsDict
+from .rollback_service_software_update_response import (
+    RollbackServiceSoftwareUpdateResponse,
+    RollbackServiceSoftwareUpdateResponseDict,
+)
+from .s3_glue_data_catalog import S3GlueDataCatalog, S3GlueDataCatalogDict
+from .s3_statistics import S3Statistics, S3StatisticsDict
+from .s3_vectors_engine import S3VectorsEngine, S3VectorsEngineDict
+from .saml_config_options import SamlConfigOptions, SamlConfigOptionsDict
+from .saml_idp import SamlIdp, SamlIdpDict
+from .saml_options_input import SamlOptionsInput, SamlOptionsInputDict
+from .saml_options_output import SamlOptionsOutput, SamlOptionsOutputDict
+from .saved_object_identifier import SavedObjectIdentifier, SavedObjectIdentifierDict
+from .scheduled_action import ScheduledAction, ScheduledActionDict
+from .scheduled_auto_tune_details import ScheduledAutoTuneDetails, ScheduledAutoTuneDetailsDict
+from .security_config_detail import SecurityConfigDetail, SecurityConfigDetailDict
+from .security_config_stats import SecurityConfigStats, SecurityConfigStatsDict
+from .security_config_summary import SecurityConfigSummary, SecurityConfigSummaryDict
+from .security_lake_direct_query_data_source import (
+    SecurityLakeDirectQueryDataSource,
+    SecurityLakeDirectQueryDataSourceDict,
+)
+from .security_policy_detail import SecurityPolicyDetail, SecurityPolicyDetailDict
+from .security_policy_stats import SecurityPolicyStats, SecurityPolicyStatsDict
+from .security_policy_summary import SecurityPolicySummary, SecurityPolicySummaryDict
+from .serverless_vector_acceleration import ServerlessVectorAcceleration, ServerlessVectorAccelerationDict
+from .service_options import ServiceOptions, ServiceOptionsDict
+from .service_quota_exceeded_exception import ServiceQuotaExceededException, ServiceQuotaExceededExceptionDict
+from .service_quota_exceeded_exception_error import (
+    ServiceQuotaExceededExceptionError,
+    ServiceQuotaExceededExceptionErrorDict,
+)
+from .service_software_options import ServiceSoftwareOptions, ServiceSoftwareOptionsDict
+from .service_vpc_endpoint import ServiceVpcEndpoint, ServiceVpcEndpointDict
+from .snapshot_options import SnapshotOptions, SnapshotOptionsDict
+from .snapshot_options_status import SnapshotOptionsStatus, SnapshotOptionsStatusDict
+from .software_update_options import SoftwareUpdateOptions, SoftwareUpdateOptionsDict
+from .software_update_options_status import SoftwareUpdateOptionsStatus, SoftwareUpdateOptionsStatusDict
+from .start_domain_maintenance_response import StartDomainMaintenanceResponse, StartDomainMaintenanceResponseDict
+from .start_elasticsearch_service_software_update_response import (
+    StartElasticsearchServiceSoftwareUpdateResponse,
+    StartElasticsearchServiceSoftwareUpdateResponseDict,
+)
+from .start_migration_response import StartMigrationResponse, StartMigrationResponseDict
+from .start_pipeline_response import StartPipelineResponse, StartPipelineResponseDict
+from .start_service_software_update_response import (
+    StartServiceSoftwareUpdateResponse,
+    StartServiceSoftwareUpdateResponseDict,
+)
+from .stop_pipeline_response import StopPipelineResponse, StopPipelineResponseDict
+from .storage_type import StorageType, StorageTypeDict
+from .storage_type_limit import StorageTypeLimit, StorageTypeLimitDict
+from .stream_bucket_config import StreamBucketConfig, StreamBucketConfigDict
+from .switchover_replication_response import SwitchoverReplicationResponse, SwitchoverReplicationResponseDict
+from .tag_model import TagModel, TagModelDict
+from .tag_resource_request import TagResourceRequest, TagResourceRequestDict
+from .tags201511_request import Tags201511Request, Tags201511RequestDict
+from .tags202111_request import Tags202111Request, Tags202111RequestDict
+from .tags_removal201511_request import TagsRemoval201511Request, TagsRemoval201511RequestDict
+from .tags_removal202111_request import TagsRemoval202111Request, TagsRemoval202111RequestDict
+from .throttling_exception import ThrottlingException, ThrottlingExceptionDict
+from .throttling_exception_error import ThrottlingExceptionError, ThrottlingExceptionErrorDict
+from .traffic_percents import TrafficPercents, TrafficPercentsDict
+from .traffic_split_options import TrafficSplitOptions, TrafficSplitOptionsDict
+from .traffic_split_request_options import TrafficSplitRequestOptions, TrafficSplitRequestOptionsDict
+from .untag_resource_request import UntagResourceRequest, UntagResourceRequestDict
+from .update_access_policy_request import UpdateAccessPolicyRequest, UpdateAccessPolicyRequestDict
+from .update_access_policy_response import UpdateAccessPolicyResponse, UpdateAccessPolicyResponseDict
+from .update_account_settings_request import UpdateAccountSettingsRequest, UpdateAccountSettingsRequestDict
+from .update_account_settings_response import UpdateAccountSettingsResponse, UpdateAccountSettingsResponseDict
+from .update_application_response import UpdateApplicationResponse, UpdateApplicationResponseDict
+from .update_clone_response import UpdateCloneResponse, UpdateCloneResponseDict
+from .update_collection_detail import UpdateCollectionDetail, UpdateCollectionDetailDict
+from .update_collection_group_detail import UpdateCollectionGroupDetail, UpdateCollectionGroupDetailDict
+from .update_collection_group_request import UpdateCollectionGroupRequest, UpdateCollectionGroupRequestDict
+from .update_collection_group_response import UpdateCollectionGroupResponse, UpdateCollectionGroupResponseDict
+from .update_collection_request import UpdateCollectionRequest, UpdateCollectionRequestDict
+from .update_collection_response import UpdateCollectionResponse, UpdateCollectionResponseDict
+from .update_data_source_response import UpdateDataSourceResponse, UpdateDataSourceResponseDict
+from .update_direct_query_data_source_response import (
+    UpdateDirectQueryDataSourceResponse,
+    UpdateDirectQueryDataSourceResponseDict,
+)
+from .update_domain_config_response import UpdateDomainConfigResponse, UpdateDomainConfigResponseDict
+from .update_elasticsearch_domain_config_response import (
+    UpdateElasticsearchDomainConfigResponse,
+    UpdateElasticsearchDomainConfigResponseDict,
+)
+from .update_iam_identity_center_config_options import (
+    UpdateIamIdentityCenterConfigOptions,
+    UpdateIamIdentityCenterConfigOptionsDict,
+)
+from .update_index_request import UpdateIndexRequest, UpdateIndexRequestDict
+from .update_index_response import UpdateIndexResponse, UpdateIndexResponseDict
+from .update_lifecycle_policy_request import UpdateLifecyclePolicyRequest, UpdateLifecyclePolicyRequestDict
+from .update_lifecycle_policy_response import UpdateLifecyclePolicyResponse, UpdateLifecyclePolicyResponseDict
+from .update_package_response import UpdatePackageResponse, UpdatePackageResponseDict
+from .update_package_scope_response import UpdatePackageScopeResponse, UpdatePackageScopeResponseDict
+from .update_pipeline_response import UpdatePipelineResponse, UpdatePipelineResponseDict
+from .update_scheduled_action_response import UpdateScheduledActionResponse, UpdateScheduledActionResponseDict
+from .update_security_config_request import UpdateSecurityConfigRequest, UpdateSecurityConfigRequestDict
+from .update_security_config_response import UpdateSecurityConfigResponse, UpdateSecurityConfigResponseDict
+from .update_security_policy_request import UpdateSecurityPolicyRequest, UpdateSecurityPolicyRequestDict
+from .update_security_policy_response import UpdateSecurityPolicyResponse, UpdateSecurityPolicyResponseDict
+from .update_vpc_endpoint_response import UpdateVpcEndpointResponse, UpdateVpcEndpointResponseDict
+from .upgrade_domain_response import UpgradeDomainResponse, UpgradeDomainResponseDict
+from .upgrade_elasticsearch_domain_response import (
+    UpgradeElasticsearchDomainResponse,
+    UpgradeElasticsearchDomainResponseDict,
+)
+from .upgrade_history import UpgradeHistory, UpgradeHistoryDict
+from .upgrade_step_item import UpgradeStepItem, UpgradeStepItemDict
+from .use_case_status import UseCaseStatus, UseCaseStatusDict
+from .validate_pipeline_response import ValidatePipelineResponse, ValidatePipelineResponseDict
+from .validation_exception import ValidationException, ValidationExceptionDict
+from .validation_exception_error import ValidationExceptionError, ValidationExceptionErrorDict
+from .validation_failure import ValidationFailure, ValidationFailureDict
+from .validation_failure_amazon_open_search_service_es_api import (
+    ValidationFailureAmazonOpenSearchServiceEsApi,
+    ValidationFailureAmazonOpenSearchServiceEsApiDict,
+)
+from .validation_message import ValidationMessage, ValidationMessageDict
+from .vector_options import VectorOptions, VectorOptionsDict
+from .version_status import VersionStatus, VersionStatusDict
+from .vpc_attachment_options import VpcAttachmentOptions, VpcAttachmentOptionsDict
+from .vpc_derived_info import VpcDerivedInfo, VpcDerivedInfoDict
+from .vpc_derived_info_status import VpcDerivedInfoStatus, VpcDerivedInfoStatusDict
+from .vpc_endpoint import VpcEndpoint, VpcEndpointDict
+from .vpc_endpoint_amazon_open_search_service_open_search_api import (
+    VpcEndpointAmazonOpenSearchServiceOpenSearchApi,
+    VpcEndpointAmazonOpenSearchServiceOpenSearchApiDict,
+)
+from .vpc_endpoint_detail import VpcEndpointDetail, VpcEndpointDetailDict
+from .vpc_endpoint_error import VpcEndpointError, VpcEndpointErrorDict
+from .vpc_endpoint_error_detail import VpcEndpointErrorDetail, VpcEndpointErrorDetailDict
+from .vpc_endpoint_summary import VpcEndpointSummary, VpcEndpointSummaryDict
+from .vpc_endpoint_summary_amazon_open_search_service_open_search_api import (
+    VpcEndpointSummaryAmazonOpenSearchServiceOpenSearchApi,
+    VpcEndpointSummaryAmazonOpenSearchServiceOpenSearchApiDict,
+)
+from .vpc_options import VpcOptions, VpcOptionsDict
+from .vpc_options_amazon_open_search_service_osis_api import (
+    VpcOptionsAmazonOpenSearchServiceOsisApi,
+    VpcOptionsAmazonOpenSearchServiceOsisApiDict,
+)
+from .window_start_time import WindowStartTime, WindowStartTimeDict
+from .workspace_configuration_input import WorkspaceConfigurationInput, WorkspaceConfigurationInputDict
+from .zone_awareness_config import ZoneAwarenessConfig, ZoneAwarenessConfigDict
+
+__all__ = [
+    "enums",
+    "AcceptInboundConnectionResponse",
+    "AcceptInboundConnectionResponseDict",
+    "AcceptInboundCrossClusterSearchConnectionResponse",
+    "AcceptInboundCrossClusterSearchConnectionResponseDict",
+    "AccessDeniedException",
+    "AccessDeniedExceptionDict",
+    "AccessDeniedExceptionError",
+    "AccessDeniedExceptionErrorDict",
+    "AccessPoliciesStatus",
+    "AccessPoliciesStatusDict",
+    "AccessPolicyDetail",
+    "AccessPolicyDetailDict",
+    "AccessPolicyStats",
+    "AccessPolicyStatsDict",
+    "AccessPolicySummary",
+    "AccessPolicySummaryDict",
+    "AccountSettingsDetail",
+    "AccountSettingsDetailDict",
+    "AddDataSourceResponse",
+    "AddDataSourceResponseDict",
+    "AddDirectQueryDataSourceResponse",
+    "AddDirectQueryDataSourceResponseDict",
+    "AddReplicationPeerResponse",
+    "AddReplicationPeerResponseDict",
+    "AdditionalLimit",
+    "AdditionalLimitDict",
+    "AdvancedOptionsStatus",
+    "AdvancedOptionsStatusDict",
+    "AdvancedSecurityOptions",
+    "AdvancedSecurityOptionsDict",
+    "AdvancedSecurityOptionsInput",
+    "AdvancedSecurityOptionsInputDict",
+    "AdvancedSecurityOptionsStatus",
+    "AdvancedSecurityOptionsStatusDict",
+    "AimlOptionsInput",
+    "AimlOptionsInputDict",
+    "AimlOptionsOutput",
+    "AimlOptionsOutputDict",
+    "AimlOptionsStatus",
+    "AimlOptionsStatusDict",
+    "AossConflictException",
+    "AossConflictExceptionDict",
+    "AossConflictExceptionError",
+    "AossConflictExceptionErrorDict",
+    "AossGetIndexResponse",
+    "AossGetIndexResponseDict",
+    "AossResourceNotFoundException",
+    "AossResourceNotFoundExceptionDict",
+    "AossResourceNotFoundExceptionError",
+    "AossResourceNotFoundExceptionErrorDict",
+    "AossServiceQuotaExceededException",
+    "AossServiceQuotaExceededExceptionDict",
+    "AossServiceQuotaExceededExceptionError",
+    "AossServiceQuotaExceededExceptionErrorDict",
+    "AossTag",
+    "AossTagDict",
+    "AossValidationException",
+    "AossValidationExceptionDict",
+    "AossValidationExceptionError",
+    "AossValidationExceptionErrorDict",
+    "AppConfig",
+    "AppConfigDict",
+    "ApplicationSummary",
+    "ApplicationSummaryDict",
+    "AssociatePackageResponse",
+    "AssociatePackageResponseDict",
+    "AssociatePackagesResponse",
+    "AssociatePackagesResponseDict",
+    "AttachDataSourceResponse",
+    "AttachDataSourceResponseDict",
+    "AuthorizeVpcEndpointAccessResponse",
+    "AuthorizeVpcEndpointAccessResponseDict",
+    "AuthorizedPrincipal",
+    "AuthorizedPrincipalDict",
+    "AutoTune",
+    "AutoTuneDetails",
+    "AutoTuneDetailsDict",
+    "AutoTuneDict",
+    "AutoTuneMaintenanceSchedule",
+    "AutoTuneMaintenanceScheduleDict",
+    "AutoTuneOptions",
+    "AutoTuneOptionsDict",
+    "AutoTuneOptionsInput",
+    "AutoTuneOptionsInputDict",
+    "AutoTuneOptionsOutput",
+    "AutoTuneOptionsOutputDict",
+    "AutoTuneOptionsStatus",
+    "AutoTuneOptionsStatusDict",
+    "AutoTuneStatus",
+    "AutoTuneStatusDict",
+    "AutomatedSnapshotPauseOptions",
+    "AutomatedSnapshotPauseOptionsDict",
+    "AutomatedSnapshotPauseOptionsStatus",
+    "AutomatedSnapshotPauseOptionsStatusDict",
+    "AutomatedSnapshotPauseRequestOptions",
+    "AutomatedSnapshotPauseRequestOptionsDict",
+    "AvailabilityZoneInfo",
+    "AvailabilityZoneInfoDict",
+    "AwsDomainInformation",
+    "AwsDomainInformationDict",
+    "BaseExceptionError",
+    "BaseExceptionErrorDict",
+    "BaseExceptionModel",
+    "BaseExceptionModelDict",
+    "BatchGetCollectionGroupRequest",
+    "BatchGetCollectionGroupRequestDict",
+    "BatchGetCollectionGroupResponse",
+    "BatchGetCollectionGroupResponseDict",
+    "BatchGetCollectionRequest",
+    "BatchGetCollectionRequestDict",
+    "BatchGetCollectionResponse",
+    "BatchGetCollectionResponseDict",
+    "BatchGetEffectiveLifecyclePolicyRequest",
+    "BatchGetEffectiveLifecyclePolicyRequestDict",
+    "BatchGetEffectiveLifecyclePolicyResponse",
+    "BatchGetEffectiveLifecyclePolicyResponseDict",
+    "BatchGetLifecyclePolicyRequest",
+    "BatchGetLifecyclePolicyRequestDict",
+    "BatchGetLifecyclePolicyResponse",
+    "BatchGetLifecyclePolicyResponseDict",
+    "BatchGetVpcEndpointRequest",
+    "BatchGetVpcEndpointRequestDict",
+    "BatchGetVpcEndpointResponse",
+    "BatchGetVpcEndpointResponseDict",
+    "BufferOptions",
+    "BufferOptionsDict",
+    "CancelDomainConfigChangeResponse",
+    "CancelDomainConfigChangeResponseDict",
+    "CancelElasticsearchServiceSoftwareUpdateResponse",
+    "CancelElasticsearchServiceSoftwareUpdateResponseDict",
+    "CancelIngestionJobRequest",
+    "CancelIngestionJobRequestDict",
+    "CancelIngestionJobResponse",
+    "CancelIngestionJobResponseDict",
+    "CancelServiceSoftwareUpdateResponse",
+    "CancelServiceSoftwareUpdateResponseDict",
+    "CancelledChangeProperty",
+    "CancelledChangePropertyDict",
+    "CapabilityBaseRequestConfig",
+    "CapabilityBaseRequestConfigDict",
+    "CapabilityBaseResponseConfig",
+    "CapabilityBaseResponseConfigDict",
+    "CapabilityExtendedResponseConfig",
+    "CapabilityExtendedResponseConfigDict",
+    "CapabilityFailure",
+    "CapabilityFailureDict",
+    "CapacityDetails",
+    "CapacityDetailsDict",
+    "CapacityLimits",
+    "CapacityLimitsDict",
+    "CategoryDiffResult",
+    "CategoryDiffResultDict",
+    "ChangeProgressDetails",
+    "ChangeProgressDetailsDict",
+    "ChangeProgressStage",
+    "ChangeProgressStageDict",
+    "ChangeProgressStatus",
+    "ChangeProgressStatusDetails",
+    "ChangeProgressStatusDetailsDict",
+    "ChangeProgressStatusDict",
+    "ClonedBlueGreenOptions",
+    "ClonedBlueGreenOptionsDict",
+    "ClonedBlueGreenScheduledAction",
+    "ClonedBlueGreenScheduledActionDict",
+    "ClonedBlueGreenUpgradeDetails",
+    "ClonedBlueGreenUpgradeDetailsDict",
+    "CloudWatchDirectQueryDataSource",
+    "CloudWatchDirectQueryDataSourceDict",
+    "CloudWatchLogDestination",
+    "CloudWatchLogDestinationDict",
+    "ClusterConfig",
+    "ClusterConfigDict",
+    "ClusterConfigStatus",
+    "ClusterConfigStatusDict",
+    "CognitoOptions",
+    "CognitoOptionsDict",
+    "CognitoOptionsStatus",
+    "CognitoOptionsStatusDict",
+    "ColdStorageOptions",
+    "ColdStorageOptionsDict",
+    "CollectionDetail",
+    "CollectionDetailDict",
+    "CollectionErrorDetail",
+    "CollectionErrorDetailDict",
+    "CollectionFilters",
+    "CollectionFiltersDict",
+    "CollectionGroupCapacityLimits",
+    "CollectionGroupCapacityLimitsDict",
+    "CollectionGroupDetail",
+    "CollectionGroupDetailDict",
+    "CollectionGroupErrorDetail",
+    "CollectionGroupErrorDetailDict",
+    "CollectionGroupSummary",
+    "CollectionGroupSummaryDict",
+    "CollectionSummary",
+    "CollectionSummaryDict",
+    "CompareDomainConfigurationResponse",
+    "CompareDomainConfigurationResponseDict",
+    "CompatibleVersionsMap",
+    "CompatibleVersionsMapDict",
+    "ConflictException",
+    "ConflictExceptionDict",
+    "ConflictExceptionError",
+    "ConflictExceptionErrorDict",
+    "ConnectionProperties",
+    "ConnectionPropertiesDict",
+    "CreateAccessPolicyRequest",
+    "CreateAccessPolicyRequestDict",
+    "CreateAccessPolicyResponse",
+    "CreateAccessPolicyResponseDict",
+    "CreateApplicationResponse",
+    "CreateApplicationResponseDict",
+    "CreateCollectionDetail",
+    "CreateCollectionDetailDict",
+    "CreateCollectionGroupDetail",
+    "CreateCollectionGroupDetailDict",
+    "CreateCollectionGroupRequest",
+    "CreateCollectionGroupRequestDict",
+    "CreateCollectionGroupResponse",
+    "CreateCollectionGroupResponseDict",
+    "CreateCollectionRequest",
+    "CreateCollectionRequestDict",
+    "CreateCollectionResponse",
+    "CreateCollectionResponseDict",
+    "CreateDomainResponse",
+    "CreateDomainResponseDict",
+    "CreateElasticsearchDomainResponse",
+    "CreateElasticsearchDomainResponseDict",
+    "CreateIamIdentityCenterConfigOptions",
+    "CreateIamIdentityCenterConfigOptionsDict",
+    "CreateIndexRequest",
+    "CreateIndexRequestDict",
+    "CreateIndexResponse",
+    "CreateIndexResponseDict",
+    "CreateIngestionJobRequest",
+    "CreateIngestionJobRequestDict",
+    "CreateIngestionJobResponse",
+    "CreateIngestionJobResponseDict",
+    "CreateIngestionStreamRequest",
+    "CreateIngestionStreamRequestDict",
+    "CreateIngestionStreamResponse",
+    "CreateIngestionStreamResponseDict",
+    "CreateLifecyclePolicyRequest",
+    "CreateLifecyclePolicyRequestDict",
+    "CreateLifecyclePolicyResponse",
+    "CreateLifecyclePolicyResponseDict",
+    "CreateOutboundConnectionResponse",
+    "CreateOutboundConnectionResponseDict",
+    "CreateOutboundCrossClusterSearchConnectionResponse",
+    "CreateOutboundCrossClusterSearchConnectionResponseDict",
+    "CreatePackageResponse",
+    "CreatePackageResponseDict",
+    "CreatePipelineEndpointResponse",
+    "CreatePipelineEndpointResponseDict",
+    "CreatePipelineResponse",
+    "CreatePipelineResponseDict",
+    "CreateSecurityConfigRequest",
+    "CreateSecurityConfigRequestDict",
+    "CreateSecurityConfigResponse",
+    "CreateSecurityConfigResponseDict",
+    "CreateSecurityPolicyRequest",
+    "CreateSecurityPolicyRequestDict",
+    "CreateSecurityPolicyResponse",
+    "CreateSecurityPolicyResponseDict",
+    "CreateVpcEndpointResponse",
+    "CreateVpcEndpointResponseDict",
+    "CrossClusterSearchConnectionProperties",
+    "CrossClusterSearchConnectionPropertiesDict",
+    "CurrentCapacity",
+    "CurrentCapacityDict",
+    "CutoverOptions",
+    "CutoverOptionsDict",
+    "CutoverRequestOptions",
+    "CutoverRequestOptionsDict",
+    "DataSource",
+    "DataSourceAttachmentSummary",
+    "DataSourceAttachmentSummaryDict",
+    "DataSourceDetails",
+    "DataSourceDetailsDict",
+    "DataSourceDict",
+    "DataSourceType",
+    "DataSourceTypeDict",
+    "DeleteAccessPolicyRequest",
+    "DeleteAccessPolicyRequestDict",
+    "DeleteCollectionDetail",
+    "DeleteCollectionDetailDict",
+    "DeleteCollectionGroupRequest",
+    "DeleteCollectionGroupRequestDict",
+    "DeleteCollectionRequest",
+    "DeleteCollectionRequestDict",
+    "DeleteCollectionResponse",
+    "DeleteCollectionResponseDict",
+    "DeleteDataSourceResponse",
+    "DeleteDataSourceResponseDict",
+    "DeleteDomainResponse",
+    "DeleteDomainResponseDict",
+    "DeleteElasticsearchDomainResponse",
+    "DeleteElasticsearchDomainResponseDict",
+    "DeleteInboundConnectionResponse",
+    "DeleteInboundConnectionResponseDict",
+    "DeleteInboundCrossClusterSearchConnectionResponse",
+    "DeleteInboundCrossClusterSearchConnectionResponseDict",
+    "DeleteIndexRequest",
+    "DeleteIndexRequestDict",
+    "DeleteIndexResponse",
+    "DeleteIndexResponseDict",
+    "DeleteIngestionStreamRequest",
+    "DeleteIngestionStreamRequestDict",
+    "DeleteIngestionStreamResponse",
+    "DeleteIngestionStreamResponseDict",
+    "DeleteLifecyclePolicyRequest",
+    "DeleteLifecyclePolicyRequestDict",
+    "DeleteOutboundConnectionResponse",
+    "DeleteOutboundConnectionResponseDict",
+    "DeleteOutboundCrossClusterSearchConnectionResponse",
+    "DeleteOutboundCrossClusterSearchConnectionResponseDict",
+    "DeletePackageResponse",
+    "DeletePackageResponseDict",
+    "DeleteSecurityConfigRequest",
+    "DeleteSecurityConfigRequestDict",
+    "DeleteSecurityPolicyRequest",
+    "DeleteSecurityPolicyRequestDict",
+    "DeleteVpcEndpointResponse",
+    "DeleteVpcEndpointResponseDict",
+    "DependencyFailureException",
+    "DependencyFailureExceptionDict",
+    "DependencyFailureExceptionError",
+    "DependencyFailureExceptionErrorDict",
+    "DeploymentStrategyOptions",
+    "DeploymentStrategyOptionsDict",
+    "DeploymentStrategyOptionsStatus",
+    "DeploymentStrategyOptionsStatusDict",
+    "DeploymentStrategyOverrideOptions",
+    "DeploymentStrategyOverrideOptionsDict",
+    "DeregisterCapabilityResponse",
+    "DeregisterCapabilityResponseDict",
+    "DescribeDataSourceAttachmentResponse",
+    "DescribeDataSourceAttachmentResponseDict",
+    "DescribeDomainAutoTunesResponse",
+    "DescribeDomainAutoTunesResponseDict",
+    "DescribeDomainChangeProgressResponse",
+    "DescribeDomainChangeProgressResponseDict",
+    "DescribeDomainConfigResponse",
+    "DescribeDomainConfigResponseDict",
+    "DescribeDomainHealthResponse",
+    "DescribeDomainHealthResponseDict",
+    "DescribeDomainNodesResponse",
+    "DescribeDomainNodesResponseDict",
+    "DescribeDomainReplicationResponse",
+    "DescribeDomainReplicationResponseDict",
+    "DescribeDomainResponse",
+    "DescribeDomainResponseDict",
+    "DescribeDomainsResponse",
+    "DescribeDomainsResponseDict",
+    "DescribeDryRunProgressResponse",
+    "DescribeDryRunProgressResponseDict",
+    "DescribeElasticsearchDomainConfigResponse",
+    "DescribeElasticsearchDomainConfigResponseDict",
+    "DescribeElasticsearchDomainResponse",
+    "DescribeElasticsearchDomainResponseDict",
+    "DescribeElasticsearchDomainsResponse",
+    "DescribeElasticsearchDomainsResponseDict",
+    "DescribeElasticsearchInstanceTypeLimitsResponse",
+    "DescribeElasticsearchInstanceTypeLimitsResponseDict",
+    "DescribeInboundConnectionsResponse",
+    "DescribeInboundConnectionsResponseDict",
+    "DescribeInboundCrossClusterSearchConnectionsResponse",
+    "DescribeInboundCrossClusterSearchConnectionsResponseDict",
+    "DescribeInsightDetailsResponse",
+    "DescribeInsightDetailsResponseDict",
+    "DescribeInstanceTypeLimitsResponse",
+    "DescribeInstanceTypeLimitsResponseDict",
+    "DescribeOutboundConnectionsResponse",
+    "DescribeOutboundConnectionsResponseDict",
+    "DescribeOutboundCrossClusterSearchConnectionsResponse",
+    "DescribeOutboundCrossClusterSearchConnectionsResponseDict",
+    "DescribePackagesFilter",
+    "DescribePackagesFilterDict",
+    "DescribePackagesResponse",
+    "DescribePackagesResponseDict",
+    "DescribeReservedElasticsearchInstanceOfferingsResponse",
+    "DescribeReservedElasticsearchInstanceOfferingsResponseDict",
+    "DescribeReservedElasticsearchInstancesResponse",
+    "DescribeReservedElasticsearchInstancesResponseDict",
+    "DescribeReservedInstanceOfferingsResponse",
+    "DescribeReservedInstanceOfferingsResponseDict",
+    "DescribeReservedInstancesResponse",
+    "DescribeReservedInstancesResponseDict",
+    "DescribeVpcEndpointsResponse",
+    "DescribeVpcEndpointsResponseDict",
+    "DetachDataSourceResponse",
+    "DetachDataSourceResponseDict",
+    "DiffItems",
+    "DiffItemsDict",
+    "DirectQueryDataSource",
+    "DirectQueryDataSourceDict",
+    "DirectQueryDataSourceType",
+    "DirectQueryDataSourceTypeDict",
+    "DisabledOperationException",
+    "DisabledOperationExceptionDict",
+    "DisabledOperationExceptionError",
+    "DisabledOperationExceptionErrorDict",
+    "DissociatePackageResponse",
+    "DissociatePackageResponseDict",
+    "DissociatePackagesResponse",
+    "DissociatePackagesResponseDict",
+    "DivergentField",
+    "DivergentFieldDict",
+    "DivergentItem",
+    "DivergentItemDict",
+    "DomainConfig",
+    "DomainConfigDict",
+    "DomainEndpointOptions",
+    "DomainEndpointOptionsAmazonOpenSearchServiceEsApi",
+    "DomainEndpointOptionsAmazonOpenSearchServiceEsApiDict",
+    "DomainEndpointOptionsDict",
+    "DomainEndpointOptionsStatus",
+    "DomainEndpointOptionsStatusDict",
+    "DomainInfo",
+    "DomainInfoDict",
+    "DomainInformation",
+    "DomainInformationContainer",
+    "DomainInformationContainerDict",
+    "DomainInformationDict",
+    "DomainMaintenanceDetails",
+    "DomainMaintenanceDetailsDict",
+    "DomainNodesStatus",
+    "DomainNodesStatusDict",
+    "DomainPackageDetails",
+    "DomainPackageDetailsDict",
+    "DomainStatus",
+    "DomainStatusDict",
+    "DryRunProgressStatus",
+    "DryRunProgressStatusDict",
+    "DryRunResults",
+    "DryRunResultsDict",
+    "Duration",
+    "DurationDict",
+    "EbsOptions",
+    "EbsOptionsAmazonOpenSearchServiceEsApi",
+    "EbsOptionsAmazonOpenSearchServiceEsApiDict",
+    "EbsOptionsDict",
+    "EbsOptionsStatus",
+    "EbsOptionsStatusDict",
+    "EffectiveLifecyclePolicyDetail",
+    "EffectiveLifecyclePolicyDetailDict",
+    "EffectiveLifecyclePolicyErrorDetail",
+    "EffectiveLifecyclePolicyErrorDetailDict",
+    "ElasticsearchClusterConfig",
+    "ElasticsearchClusterConfigDict",
+    "ElasticsearchClusterConfigStatus",
+    "ElasticsearchClusterConfigStatusDict",
+    "ElasticsearchDomainConfig",
+    "ElasticsearchDomainConfigDict",
+    "ElasticsearchDomainStatus",
+    "ElasticsearchDomainStatusDict",
+    "ElasticsearchVersionStatus",
+    "ElasticsearchVersionStatusDict",
+    "EncryptionAtRestOptions",
+    "EncryptionAtRestOptionsDict",
+    "EncryptionAtRestOptionsStatus",
+    "EncryptionAtRestOptionsStatusDict",
+    "EncryptionConfig",
+    "EncryptionConfigDict",
+    "EngineModeStatus",
+    "EngineModeStatusDict",
+    "EnvironmentInfo",
+    "EnvironmentInfoDict",
+    "ErrorDetails",
+    "ErrorDetailsDict",
+    "EsAccessPoliciesStatus",
+    "EsAccessPoliciesStatusDict",
+    "EsAdditionalLimit",
+    "EsAdditionalLimitDict",
+    "EsAdvancedOptionsStatus",
+    "EsAdvancedOptionsStatusDict",
+    "EsAdvancedSecurityOptions",
+    "EsAdvancedSecurityOptionsDict",
+    "EsAdvancedSecurityOptionsInput",
+    "EsAdvancedSecurityOptionsInputDict",
+    "EsAuthorizedPrincipal",
+    "EsAuthorizedPrincipalDict",
+    "EsAutoTune",
+    "EsAutoTuneDict",
+    "EsAutoTuneMaintenanceSchedule",
+    "EsAutoTuneMaintenanceScheduleDict",
+    "EsAutoTuneOptions",
+    "EsAutoTuneOptionsAmazonOpenSearchServiceEsApi",
+    "EsAutoTuneOptionsAmazonOpenSearchServiceEsApiDict",
+    "EsAutoTuneOptionsDict",
+    "EsAutoTuneOptionsInput",
+    "EsAutoTuneOptionsInputDict",
+    "EsAutoTuneOptionsOutput",
+    "EsAutoTuneOptionsOutputDict",
+    "EsCcsInboundConnectionSearch201511Request",
+    "EsCcsInboundConnectionSearch201511RequestDict",
+    "EsCcsOutboundConnection201511Request",
+    "EsCcsOutboundConnection201511RequestDict",
+    "EsCcsOutboundConnectionSearch201511Request",
+    "EsCcsOutboundConnectionSearch201511RequestDict",
+    "EsChangeProgressDetails",
+    "EsChangeProgressDetailsDict",
+    "EsCognitoOptions",
+    "EsCognitoOptionsDict",
+    "EsColdStorageOptions",
+    "EsColdStorageOptionsDict",
+    "EsCompatibleVersionsMap",
+    "EsCompatibleVersionsMapDict",
+    "EsDescribeDomainAutoTunesResponse",
+    "EsDescribeDomainAutoTunesResponseDict",
+    "EsDescribePackagesFilter",
+    "EsDescribePackagesFilterDict",
+    "EsDescribePackagesResponse",
+    "EsDescribePackagesResponseDict",
+    "EsDomain201511Request",
+    "EsDomain201511RequestDict",
+    "EsDomainAuthorizeVpcEndpointAccess201511Request",
+    "EsDomainAuthorizeVpcEndpointAccess201511RequestDict",
+    "EsDomainClone201511Request",
+    "EsDomainClone201511RequestDict",
+    "EsDomainConfig201511Request",
+    "EsDomainConfig201511RequestAmazonOpenSearchServiceEsApi",
+    "EsDomainConfig201511RequestAmazonOpenSearchServiceEsApiDict",
+    "EsDomainConfig201511RequestDict",
+    "EsDomainConfigCancel201511Request",
+    "EsDomainConfigCancel201511RequestDict",
+    "EsDomainEndpointOptions",
+    "EsDomainEndpointOptionsDict",
+    "EsDomainInfo",
+    "EsDomainInfo201511Request",
+    "EsDomainInfo201511RequestDict",
+    "EsDomainInfoDict",
+    "EsDomainPackageDetails",
+    "EsDomainPackageDetailsAmazonOpenSearchServicePackagesApi",
+    "EsDomainPackageDetailsAmazonOpenSearchServicePackagesApiDict",
+    "EsDomainPackageDetailsDict",
+    "EsDomainRevokeVpcEndpointAccess201511Request",
+    "EsDomainRevokeVpcEndpointAccess201511RequestDict",
+    "EsDryRunResults",
+    "EsDryRunResultsDict",
+    "EsDuration",
+    "EsDurationDict",
+    "EsEbsOptions",
+    "EsEbsOptionsDict",
+    "EsEncryptionAtRestOptions",
+    "EsEncryptionAtRestOptionsDict",
+    "EsErrorDetails",
+    "EsErrorDetailsDict",
+    "EsFilter",
+    "EsFilterDict",
+    "EsGetPackageVersionHistoryResponse",
+    "EsGetPackageVersionHistoryResponseDict",
+    "EsGetUpgradeHistoryResponse",
+    "EsGetUpgradeHistoryResponseDict",
+    "EsGetUpgradeStatusResponse",
+    "EsGetUpgradeStatusResponseDict",
+    "EsLimits",
+    "EsLimitsDict",
+    "EsListDomainNamesResponse",
+    "EsListDomainNamesResponseDict",
+    "EsListDomainsForPackageResponse",
+    "EsListDomainsForPackageResponseDict",
+    "EsListPackagesForDomainResponse",
+    "EsListPackagesForDomainResponseDict",
+    "EsListTagsResponse",
+    "EsListTagsResponseDict",
+    "EsListVpcEndpointAccessResponse",
+    "EsListVpcEndpointAccessResponseDict",
+    "EsListVpcEndpointsForDomainResponse",
+    "EsListVpcEndpointsForDomainResponseDict",
+    "EsListVpcEndpointsResponse",
+    "EsListVpcEndpointsResponseDict",
+    "EsLogPublishingOption",
+    "EsLogPublishingOptionDict",
+    "EsLogPublishingOptionsStatus",
+    "EsLogPublishingOptionsStatusDict",
+    "EsMasterUserOptions",
+    "EsMasterUserOptionsDict",
+    "EsNodeToNodeEncryptionOptions",
+    "EsNodeToNodeEncryptionOptionsDict",
+    "EsOptionStatus",
+    "EsOptionStatusDict",
+    "EsPackageDetails",
+    "EsPackageDetailsDict",
+    "EsPackageSource",
+    "EsPackageSourceDict",
+    "EsPackageVersionHistory",
+    "EsPackageVersionHistoryDict",
+    "EsPurchaseReservedInstanceOffering201511Request",
+    "EsPurchaseReservedInstanceOffering201511RequestDict",
+    "EsSamlIdp",
+    "EsSamlIdpDict",
+    "EsSamlOptionsInput",
+    "EsSamlOptionsInputDict",
+    "EsSamlOptionsOutput",
+    "EsSamlOptionsOutputDict",
+    "EsServiceSoftwareOptions",
+    "EsServiceSoftwareOptionsDict",
+    "EsServiceSoftwareUpdateCancel201511Request",
+    "EsServiceSoftwareUpdateCancel201511RequestDict",
+    "EsServiceSoftwareUpdateStart201511Request",
+    "EsServiceSoftwareUpdateStart201511RequestDict",
+    "EsSnapshotOptions",
+    "EsSnapshotOptionsDict",
+    "EsStorageType",
+    "EsStorageTypeDict",
+    "EsStorageTypeLimit",
+    "EsStorageTypeLimitDict",
+    "EsTag",
+    "EsTagDict",
+    "EsUpgradeDomain201511Request",
+    "EsUpgradeDomain201511RequestDict",
+    "EsUpgradeHistory",
+    "EsUpgradeHistoryDict",
+    "EsUpgradeStepItem",
+    "EsUpgradeStepItemDict",
+    "EsVpcDerivedInfo",
+    "EsVpcDerivedInfoDict",
+    "EsVpcEndpoints201511Request",
+    "EsVpcEndpoints201511RequestDict",
+    "EsVpcEndpointsDescribe201511Request",
+    "EsVpcEndpointsDescribe201511RequestDict",
+    "EsVpcEndpointsUpdate201511Request",
+    "EsVpcEndpointsUpdate201511RequestDict",
+    "EsVpcOptions",
+    "EsVpcOptionsDict",
+    "EsZoneAwarenessConfig",
+    "EsZoneAwarenessConfigDict",
+    "ExportOptions",
+    "ExportOptionsDict",
+    "FailoverReplicationResponse",
+    "FailoverReplicationResponseDict",
+    "Filter",
+    "FilterDict",
+    "FipsEndpoints",
+    "FipsEndpointsDict",
+    "GetAccessPolicyRequest",
+    "GetAccessPolicyRequestDict",
+    "GetAccessPolicyResponse",
+    "GetAccessPolicyResponseDict",
+    "GetAccountSettingsResponse",
+    "GetAccountSettingsResponseDict",
+    "GetApplicationResponse",
+    "GetApplicationResponseDict",
+    "GetCapabilityResponse",
+    "GetCapabilityResponseDict",
+    "GetCompatibleElasticsearchVersionsResponse",
+    "GetCompatibleElasticsearchVersionsResponseDict",
+    "GetCompatibleVersionsResponse",
+    "GetCompatibleVersionsResponseDict",
+    "GetDataSourceResponse",
+    "GetDataSourceResponseDict",
+    "GetDefaultApplicationSettingResponse",
+    "GetDefaultApplicationSettingResponseDict",
+    "GetDirectQueryDataSourceResponse",
+    "GetDirectQueryDataSourceResponseDict",
+    "GetDomainMaintenanceStatusResponse",
+    "GetDomainMaintenanceStatusResponseDict",
+    "GetIndexRequest",
+    "GetIndexRequestDict",
+    "GetIndexResponse",
+    "GetIndexResponseDict",
+    "GetIngestionJobRequest",
+    "GetIngestionJobRequestDict",
+    "GetIngestionJobResponse",
+    "GetIngestionJobResponseDict",
+    "GetIngestionStreamRequest",
+    "GetIngestionStreamRequestDict",
+    "GetIngestionStreamResponse",
+    "GetIngestionStreamResponseDict",
+    "GetMigrationResponse",
+    "GetMigrationResponseDict",
+    "GetPackageVersionHistoryResponse",
+    "GetPackageVersionHistoryResponseDict",
+    "GetPipelineBlueprintResponse",
+    "GetPipelineBlueprintResponseDict",
+    "GetPipelineChangeProgressResponse",
+    "GetPipelineChangeProgressResponseDict",
+    "GetPipelineResponse",
+    "GetPipelineResponseDict",
+    "GetPoliciesStatsResponse",
+    "GetPoliciesStatsResponseDict",
+    "GetResourcePolicyResponse",
+    "GetResourcePolicyResponseDict",
+    "GetSecurityConfigRequest",
+    "GetSecurityConfigRequestDict",
+    "GetSecurityConfigResponse",
+    "GetSecurityConfigResponseDict",
+    "GetSecurityPolicyRequest",
+    "GetSecurityPolicyRequestDict",
+    "GetSecurityPolicyResponse",
+    "GetSecurityPolicyResponseDict",
+    "GetUpgradeHistoryResponse",
+    "GetUpgradeHistoryResponseDict",
+    "GetUpgradeStatusResponse",
+    "GetUpgradeStatusResponseDict",
+    "IamFederationConfigOptions",
+    "IamFederationConfigOptionsDict",
+    "IamFederationOptionsInput",
+    "IamFederationOptionsInputDict",
+    "IamFederationOptionsOutput",
+    "IamFederationOptionsOutputDict",
+    "IamIdentityCenterConfigOptions",
+    "IamIdentityCenterConfigOptionsDict",
+    "IamIdentityCenterOptions",
+    "IamIdentityCenterOptionsDict",
+    "IamIdentityCenterOptionsInput",
+    "IamIdentityCenterOptionsInputDict",
+    "IdentityCenterOptions",
+    "IdentityCenterOptionsDict",
+    "IdentityCenterOptionsInput",
+    "IdentityCenterOptionsInputDict",
+    "IdentityCenterOptionsStatus",
+    "IdentityCenterOptionsStatusDict",
+    "InboundConnection",
+    "InboundConnectionDict",
+    "InboundConnectionStatus",
+    "InboundConnectionStatusDict",
+    "InboundCrossClusterSearchConnection",
+    "InboundCrossClusterSearchConnectionDict",
+    "InboundCrossClusterSearchConnectionStatus",
+    "InboundCrossClusterSearchConnectionStatusAmazonOpenSearchServiceOperationsApi",
+    "InboundCrossClusterSearchConnectionStatusAmazonOpenSearchServiceOperationsApiDict",
+    "InboundCrossClusterSearchConnectionStatusDict",
+    "IngestionAlert",
+    "IngestionAlertDict",
+    "IngestionFailureReason",
+    "IngestionFailureReasonDict",
+    "IngestionJobDetail",
+    "IngestionJobDetailDict",
+    "IngestionJobS3Source",
+    "IngestionJobS3SourceDict",
+    "IngestionJobSource",
+    "IngestionJobSourceDict",
+    "IngestionJobSummary",
+    "IngestionJobSummaryDict",
+    "IngestionStatistics",
+    "IngestionStatisticsDict",
+    "IngestionStreamDetail",
+    "IngestionStreamDetailDict",
+    "IngestionStreamS3Source",
+    "IngestionStreamS3SourceDict",
+    "IngestionStreamSource",
+    "IngestionStreamSourceDict",
+    "IngestionStreamSummary",
+    "IngestionStreamSummaryDict",
+    "Insight",
+    "InsightDict",
+    "InsightEntity",
+    "InsightEntityDict",
+    "InsightFeedbackEntity",
+    "InsightFeedbackEntityDict",
+    "InsightFeedbackResponse",
+    "InsightFeedbackResponseDict",
+    "InsightField",
+    "InsightFieldDict",
+    "InsightTimeRange",
+    "InsightTimeRangeDict",
+    "InstanceCountLimits",
+    "InstanceCountLimitsDict",
+    "InstanceLimits",
+    "InstanceLimitsDict",
+    "InstanceTypeDetails",
+    "InstanceTypeDetailsDict",
+    "InternalException",
+    "InternalExceptionDict",
+    "InternalExceptionError",
+    "InternalExceptionErrorDict",
+    "InternalServerException",
+    "InternalServerExceptionDict",
+    "InternalServerExceptionError",
+    "InternalServerExceptionErrorDict",
+    "InvalidPaginationTokenException",
+    "InvalidPaginationTokenExceptionDict",
+    "InvalidPaginationTokenExceptionError",
+    "InvalidPaginationTokenExceptionErrorDict",
+    "InvalidTypeException",
+    "InvalidTypeExceptionDict",
+    "InvalidTypeExceptionError",
+    "InvalidTypeExceptionErrorDict",
+    "IpAddressTypeStatus",
+    "IpAddressTypeStatusDict",
+    "JwtOptionsInput",
+    "JwtOptionsInputDict",
+    "JwtOptionsOutput",
+    "JwtOptionsOutputDict",
+    "KeyStoreAccessOption",
+    "KeyStoreAccessOptionDict",
+    "LifecyclePolicyDetail",
+    "LifecyclePolicyDetailDict",
+    "LifecyclePolicyErrorDetail",
+    "LifecyclePolicyErrorDetailDict",
+    "LifecyclePolicyIdentifier",
+    "LifecyclePolicyIdentifierDict",
+    "LifecyclePolicyResourceIdentifier",
+    "LifecyclePolicyResourceIdentifierDict",
+    "LifecyclePolicyStats",
+    "LifecyclePolicyStatsDict",
+    "LifecyclePolicySummary",
+    "LifecyclePolicySummaryDict",
+    "LimitExceededException",
+    "LimitExceededExceptionDict",
+    "LimitExceededExceptionError",
+    "LimitExceededExceptionErrorDict",
+    "Limits",
+    "LimitsDict",
+    "ListAccessPoliciesRequest",
+    "ListAccessPoliciesRequestDict",
+    "ListAccessPoliciesResponse",
+    "ListAccessPoliciesResponseDict",
+    "ListApplicationsResponse",
+    "ListApplicationsResponseDict",
+    "ListCollectionGroupsRequest",
+    "ListCollectionGroupsRequestDict",
+    "ListCollectionGroupsResponse",
+    "ListCollectionGroupsResponseDict",
+    "ListCollectionsRequest",
+    "ListCollectionsRequestDict",
+    "ListCollectionsResponse",
+    "ListCollectionsResponseDict",
+    "ListDataSourceAttachmentsResponse",
+    "ListDataSourceAttachmentsResponseDict",
+    "ListDataSourcesResponse",
+    "ListDataSourcesResponseDict",
+    "ListDirectQueryDataSourcesResponse",
+    "ListDirectQueryDataSourcesResponseDict",
+    "ListDomainMaintenancesResponse",
+    "ListDomainMaintenancesResponseDict",
+    "ListDomainNamesResponse",
+    "ListDomainNamesResponseDict",
+    "ListDomainsForPackageResponse",
+    "ListDomainsForPackageResponseDict",
+    "ListElasticsearchInstanceTypesResponse",
+    "ListElasticsearchInstanceTypesResponseDict",
+    "ListElasticsearchVersionsResponse",
+    "ListElasticsearchVersionsResponseDict",
+    "ListIngestionJobsRequest",
+    "ListIngestionJobsRequestDict",
+    "ListIngestionJobsResponse",
+    "ListIngestionJobsResponseDict",
+    "ListIngestionStreamsRequest",
+    "ListIngestionStreamsRequestDict",
+    "ListIngestionStreamsResponse",
+    "ListIngestionStreamsResponseDict",
+    "ListInsightsResponse",
+    "ListInsightsResponseDict",
+    "ListInstanceTypeDetailsResponse",
+    "ListInstanceTypeDetailsResponseDict",
+    "ListLifecyclePoliciesRequest",
+    "ListLifecyclePoliciesRequestDict",
+    "ListLifecyclePoliciesResponse",
+    "ListLifecyclePoliciesResponseDict",
+    "ListMigrationsResponse",
+    "ListMigrationsResponseDict",
+    "ListPackagesForDomainResponse",
+    "ListPackagesForDomainResponseDict",
+    "ListPipelineBlueprintsResponse",
+    "ListPipelineBlueprintsResponseDict",
+    "ListPipelineEndpointConnectionsResponse",
+    "ListPipelineEndpointConnectionsResponseDict",
+    "ListPipelineEndpointsResponse",
+    "ListPipelineEndpointsResponseDict",
+    "ListPipelinesResponse",
+    "ListPipelinesResponseDict",
+    "ListScheduledActionsResponse",
+    "ListScheduledActionsResponseDict",
+    "ListSecurityConfigsRequest",
+    "ListSecurityConfigsRequestDict",
+    "ListSecurityConfigsResponse",
+    "ListSecurityConfigsResponseDict",
+    "ListSecurityPoliciesRequest",
+    "ListSecurityPoliciesRequestDict",
+    "ListSecurityPoliciesResponse",
+    "ListSecurityPoliciesResponseDict",
+    "ListTagsForResourceRequest",
+    "ListTagsForResourceRequestDict",
+    "ListTagsForResourceResponse",
+    "ListTagsForResourceResponseDict",
+    "ListTagsResponse",
+    "ListTagsResponseDict",
+    "ListVersionsResponse",
+    "ListVersionsResponseDict",
+    "ListVpcEndpointAccessResponse",
+    "ListVpcEndpointAccessResponseDict",
+    "ListVpcEndpointsForDomainResponse",
+    "ListVpcEndpointsForDomainResponseDict",
+    "ListVpcEndpointsResponse",
+    "ListVpcEndpointsResponseDict",
+    "LogPublishingOption",
+    "LogPublishingOptionDict",
+    "LogPublishingOptions",
+    "LogPublishingOptionsDict",
+    "LogPublishingOptionsStatus",
+    "LogPublishingOptionsStatusDict",
+    "MasterUserOptions",
+    "MasterUserOptionsDict",
+    "MigrationError",
+    "MigrationErrorDict",
+    "MigrationOptions",
+    "MigrationOptionsDict",
+    "MigrationSource",
+    "MigrationSourceDict",
+    "MigrationSummary",
+    "MigrationSummaryDict",
+    "MigrationWorkspace",
+    "MigrationWorkspaceDict",
+    "ModifyingProperties",
+    "ModifyingPropertiesDict",
+    "NaturalLanguageQueryGenerationOptionsInput",
+    "NaturalLanguageQueryGenerationOptionsInputDict",
+    "NaturalLanguageQueryGenerationOptionsOutput",
+    "NaturalLanguageQueryGenerationOptionsOutputDict",
+    "NodeConfig",
+    "NodeConfigDict",
+    "NodeOption",
+    "NodeOptionDict",
+    "NodeToNodeEncryptionOptions",
+    "NodeToNodeEncryptionOptionsDict",
+    "NodeToNodeEncryptionOptionsStatus",
+    "NodeToNodeEncryptionOptionsStatusDict",
+    "OcuLimitExceededException",
+    "OcuLimitExceededExceptionDict",
+    "OcuLimitExceededExceptionError",
+    "OcuLimitExceededExceptionErrorDict",
+    "OffPeakWindow",
+    "OffPeakWindowDict",
+    "OffPeakWindowOptions",
+    "OffPeakWindowOptionsDict",
+    "OffPeakWindowOptionsStatus",
+    "OffPeakWindowOptionsStatusDict",
+    "OpensearchAppMigrations202111Request",
+    "OpensearchAppMigrations202111RequestDict",
+    "OpensearchApplication202111Request",
+    "OpensearchApplication202111RequestDict",
+    "OpensearchApplication202111RequestUpdateApplication",
+    "OpensearchApplication202111RequestUpdateApplicationDict",
+    "OpensearchApplicationAttachDataSource202111Request",
+    "OpensearchApplicationAttachDataSource202111RequestDict",
+    "OpensearchApplicationCapabilityRegister202111Request",
+    "OpensearchApplicationCapabilityRegister202111RequestDict",
+    "OpensearchApplicationDescribeDataSourceAttachment202111Request",
+    "OpensearchApplicationDescribeDataSourceAttachment202111RequestDict",
+    "OpensearchApplicationDetachDataSource202111Request",
+    "OpensearchApplicationDetachDataSource202111RequestDict",
+    "OpensearchApplicationListDataSourceAttachments202111Request",
+    "OpensearchApplicationListDataSourceAttachments202111RequestDict",
+    "OpensearchCcInboundConnectionSearch202111Request",
+    "OpensearchCcInboundConnectionSearch202111RequestDict",
+    "OpensearchCcOutboundConnection202111Request",
+    "OpensearchCcOutboundConnection202111RequestDict",
+    "OpensearchCcOutboundConnectionSearch202111Request",
+    "OpensearchCcOutboundConnectionSearch202111RequestDict",
+    "OpensearchCompareDomainConfiguration202111Request",
+    "OpensearchCompareDomainConfiguration202111RequestDict",
+    "OpensearchDefaultApplicationSetting202111Request",
+    "OpensearchDefaultApplicationSetting202111RequestDict",
+    "OpensearchDirectQueryDataSource202111Request",
+    "OpensearchDirectQueryDataSource202111RequestDict",
+    "OpensearchDirectQueryDataSource202111RequestUpdateDirectQueryDataSource",
+    "OpensearchDirectQueryDataSource202111RequestUpdateDirectQueryDataSourceDict",
+    "OpensearchDomain202111Request",
+    "OpensearchDomain202111RequestDict",
+    "OpensearchDomainAuthorizeVpcEndpointAccess202111Request",
+    "OpensearchDomainAuthorizeVpcEndpointAccess202111RequestDict",
+    "OpensearchDomainClone202111Request",
+    "OpensearchDomainClone202111RequestDict",
+    "OpensearchDomainConfig202111Request",
+    "OpensearchDomainConfig202111RequestDict",
+    "OpensearchDomainConfigCancel202111Request",
+    "OpensearchDomainConfigCancel202111RequestDict",
+    "OpensearchDomainDataSource202111Request",
+    "OpensearchDomainDataSource202111RequestDict",
+    "OpensearchDomainDataSource202111RequestUpdateDataSource",
+    "OpensearchDomainDataSource202111RequestUpdateDataSourceDict",
+    "OpensearchDomainDomainMaintenance202111Request",
+    "OpensearchDomainDomainMaintenance202111RequestDict",
+    "OpensearchDomainIndex202111Request",
+    "OpensearchDomainIndex202111RequestDict",
+    "OpensearchDomainIndex202111RequestUpdateIndex",
+    "OpensearchDomainIndex202111RequestUpdateIndexDict",
+    "OpensearchDomainInfo202111Request",
+    "OpensearchDomainInfo202111RequestDict",
+    "OpensearchDomainReplicationAddPeer202111Request",
+    "OpensearchDomainReplicationAddPeer202111RequestDict",
+    "OpensearchDomainReplicationFailover202111Request",
+    "OpensearchDomainReplicationFailover202111RequestDict",
+    "OpensearchDomainReplicationRemovePeer202111Request",
+    "OpensearchDomainReplicationRemovePeer202111RequestDict",
+    "OpensearchDomainReplicationSwitchover202111Request",
+    "OpensearchDomainReplicationSwitchover202111RequestDict",
+    "OpensearchDomainRevokeVpcEndpointAccess202111Request",
+    "OpensearchDomainRevokeVpcEndpointAccess202111RequestDict",
+    "OpensearchDomainScheduledActionUpdate202111Request",
+    "OpensearchDomainScheduledActionUpdate202111RequestDict",
+    "OpensearchInsightDetails202111Request",
+    "OpensearchInsightDetails202111RequestDict",
+    "OpensearchInsightFeedback202111Request",
+    "OpensearchInsightFeedback202111RequestDict",
+    "OpensearchInsights202111Request",
+    "OpensearchInsights202111RequestDict",
+    "OpensearchPurchaseReservedInstanceOffering202111Request",
+    "OpensearchPurchaseReservedInstanceOffering202111RequestDict",
+    "OpensearchServiceSoftwareUpdateCancel202111Request",
+    "OpensearchServiceSoftwareUpdateCancel202111RequestDict",
+    "OpensearchServiceSoftwareUpdateRollback202111Request",
+    "OpensearchServiceSoftwareUpdateRollback202111RequestDict",
+    "OpensearchServiceSoftwareUpdateStart202111Request",
+    "OpensearchServiceSoftwareUpdateStart202111RequestDict",
+    "OpensearchUpgradeDomain202111Request",
+    "OpensearchUpgradeDomain202111RequestDict",
+    "OpensearchVpcEndpoints202111Request",
+    "OpensearchVpcEndpoints202111RequestDict",
+    "OpensearchVpcEndpointsDescribe202111Request",
+    "OpensearchVpcEndpointsDescribe202111RequestDict",
+    "OpensearchVpcEndpointsUpdate202111Request",
+    "OpensearchVpcEndpointsUpdate202111RequestDict",
+    "OptionStatus",
+    "OptionStatusDict",
+    "OsisAccessDeniedException",
+    "OsisAccessDeniedExceptionDict",
+    "OsisAccessDeniedExceptionError",
+    "OsisAccessDeniedExceptionErrorDict",
+    "OsisChangeProgressStage",
+    "OsisChangeProgressStageDict",
+    "OsisConflictException",
+    "OsisConflictExceptionDict",
+    "OsisConflictExceptionError",
+    "OsisConflictExceptionErrorDict",
+    "OsisCreatePipeline202211Request",
+    "OsisCreatePipeline202211RequestDict",
+    "OsisCreatePipelineEndpoint202211Request",
+    "OsisCreatePipelineEndpoint202211RequestDict",
+    "OsisDisabledOperationException",
+    "OsisDisabledOperationExceptionDict",
+    "OsisDisabledOperationExceptionError",
+    "OsisDisabledOperationExceptionErrorDict",
+    "OsisEncryptionAtRestOptions",
+    "OsisEncryptionAtRestOptionsDict",
+    "OsisInternalException",
+    "OsisInternalExceptionDict",
+    "OsisInternalExceptionError",
+    "OsisInternalExceptionErrorDict",
+    "OsisInvalidPaginationTokenException",
+    "OsisInvalidPaginationTokenExceptionDict",
+    "OsisInvalidPaginationTokenExceptionError",
+    "OsisInvalidPaginationTokenExceptionErrorDict",
+    "OsisListTagsForResourceResponse",
+    "OsisListTagsForResourceResponseDict",
+    "OsisResourceNotFoundException",
+    "OsisResourceNotFoundExceptionDict",
+    "OsisResourceNotFoundExceptionError",
+    "OsisResourceNotFoundExceptionErrorDict",
+    "OsisResourcePolicy202211Request",
+    "OsisResourcePolicy202211RequestDict",
+    "OsisRevokePipelineEndpointConnections202211Request",
+    "OsisRevokePipelineEndpointConnections202211RequestDict",
+    "OsisTag",
+    "OsisTagDict",
+    "OsisTagResource202211Request",
+    "OsisTagResource202211RequestDict",
+    "OsisUntagResource202211Request",
+    "OsisUntagResource202211RequestDict",
+    "OsisUpdatePipeline202211Request",
+    "OsisUpdatePipeline202211RequestDict",
+    "OsisValidatePipeline202211Request",
+    "OsisValidatePipeline202211RequestDict",
+    "OsisValidationException",
+    "OsisValidationExceptionDict",
+    "OsisValidationExceptionError",
+    "OsisValidationExceptionErrorDict",
+    "OsisVpcEndpoint",
+    "OsisVpcEndpointDict",
+    "OutboundConnection",
+    "OutboundConnectionDict",
+    "OutboundConnectionStatus",
+    "OutboundConnectionStatusDict",
+    "OutboundCrossClusterSearchConnection",
+    "OutboundCrossClusterSearchConnectionDict",
+    "OutboundCrossClusterSearchConnectionStatus",
+    "OutboundCrossClusterSearchConnectionStatusDict",
+    "PackageAssociationConfiguration",
+    "PackageAssociationConfigurationDict",
+    "PackageConfiguration",
+    "PackageConfigurationDict",
+    "PackageDetails",
+    "PackageDetailsDict",
+    "PackageDetailsForAssociation",
+    "PackageDetailsForAssociationDict",
+    "PackageEncryptionOptions",
+    "PackageEncryptionOptionsDict",
+    "PackageSource",
+    "PackageSourceDict",
+    "PackageVendingOptions",
+    "PackageVendingOptionsDict",
+    "PackageVersionHistory",
+    "PackageVersionHistoryDict",
+    "Packages201511Request",
+    "Packages201511RequestDict",
+    "Packages202111Request",
+    "Packages202111RequestDict",
+    "PackagesAssociate202111Request",
+    "PackagesAssociate202111RequestDict",
+    "PackagesAssociateMultiple202111Request",
+    "PackagesAssociateMultiple202111RequestDict",
+    "PackagesDescribe201511Request",
+    "PackagesDescribe201511RequestDict",
+    "PackagesDescribe202111Request",
+    "PackagesDescribe202111RequestDict",
+    "PackagesDissociateMultiple202111Request",
+    "PackagesDissociateMultiple202111RequestDict",
+    "PackagesUpdate201511Request",
+    "PackagesUpdate201511RequestDict",
+    "PackagesUpdate202111Request",
+    "PackagesUpdate202111RequestDict",
+    "PackagesUpdateScope202111Request",
+    "PackagesUpdateScope202111RequestDict",
+    "Pipeline",
+    "PipelineBlueprint",
+    "PipelineBlueprintDict",
+    "PipelineBlueprintSummary",
+    "PipelineBlueprintSummaryDict",
+    "PipelineDestination",
+    "PipelineDestinationDict",
+    "PipelineDict",
+    "PipelineEndpoint",
+    "PipelineEndpointConnection",
+    "PipelineEndpointConnectionDict",
+    "PipelineEndpointDict",
+    "PipelineEndpointVpcOptions",
+    "PipelineEndpointVpcOptionsDict",
+    "PipelineStatusReason",
+    "PipelineStatusReasonDict",
+    "PipelineSummary",
+    "PipelineSummaryDict",
+    "PluginProperties",
+    "PluginPropertiesDict",
+    "PrometheusDirectQueryDataSource",
+    "PrometheusDirectQueryDataSourceDict",
+    "PurchaseReservedElasticsearchInstanceOfferingResponse",
+    "PurchaseReservedElasticsearchInstanceOfferingResponseDict",
+    "PurchaseReservedInstanceOfferingResponse",
+    "PurchaseReservedInstanceOfferingResponseDict",
+    "PutDefaultApplicationSettingResponse",
+    "PutDefaultApplicationSettingResponseDict",
+    "PutResourcePolicyResponse",
+    "PutResourcePolicyResponseDict",
+    "RecurringCharge",
+    "RecurringChargeDict",
+    "RegisterCapabilityResponse",
+    "RegisterCapabilityResponseDict",
+    "RejectInboundConnectionResponse",
+    "RejectInboundConnectionResponseDict",
+    "RejectInboundCrossClusterSearchConnectionResponse",
+    "RejectInboundCrossClusterSearchConnectionResponseDict",
+    "RemoveReplicationPeerResponse",
+    "RemoveReplicationPeerResponseDict",
+    "ReplicationPeer",
+    "ReplicationPeerDict",
+    "ReservedElasticsearchInstance",
+    "ReservedElasticsearchInstanceDict",
+    "ReservedElasticsearchInstanceOffering",
+    "ReservedElasticsearchInstanceOfferingDict",
+    "ReservedInstance",
+    "ReservedInstanceDict",
+    "ReservedInstanceOffering",
+    "ReservedInstanceOfferingDict",
+    "ResourceNotFoundException",
+    "ResourceNotFoundExceptionDict",
+    "ResourceNotFoundExceptionError",
+    "ResourceNotFoundExceptionErrorDict",
+    "RetentionOptions",
+    "RetentionOptionsDict",
+    "RevokePipelineEndpointConnectionsResponse",
+    "RevokePipelineEndpointConnectionsResponseDict",
+    "RollbackServiceSoftwareOptions",
+    "RollbackServiceSoftwareOptionsDict",
+    "RollbackServiceSoftwareUpdateResponse",
+    "RollbackServiceSoftwareUpdateResponseDict",
+    "S3GlueDataCatalog",
+    "S3GlueDataCatalogDict",
+    "S3Statistics",
+    "S3StatisticsDict",
+    "S3VectorsEngine",
+    "S3VectorsEngineDict",
+    "SamlConfigOptions",
+    "SamlConfigOptionsDict",
+    "SamlIdp",
+    "SamlIdpDict",
+    "SamlOptionsInput",
+    "SamlOptionsInputDict",
+    "SamlOptionsOutput",
+    "SamlOptionsOutputDict",
+    "SavedObjectIdentifier",
+    "SavedObjectIdentifierDict",
+    "ScheduledAction",
+    "ScheduledActionDict",
+    "ScheduledAutoTuneDetails",
+    "ScheduledAutoTuneDetailsDict",
+    "SecurityConfigDetail",
+    "SecurityConfigDetailDict",
+    "SecurityConfigStats",
+    "SecurityConfigStatsDict",
+    "SecurityConfigSummary",
+    "SecurityConfigSummaryDict",
+    "SecurityLakeDirectQueryDataSource",
+    "SecurityLakeDirectQueryDataSourceDict",
+    "SecurityPolicyDetail",
+    "SecurityPolicyDetailDict",
+    "SecurityPolicyStats",
+    "SecurityPolicyStatsDict",
+    "SecurityPolicySummary",
+    "SecurityPolicySummaryDict",
+    "ServerlessVectorAcceleration",
+    "ServerlessVectorAccelerationDict",
+    "ServiceOptions",
+    "ServiceOptionsDict",
+    "ServiceQuotaExceededException",
+    "ServiceQuotaExceededExceptionDict",
+    "ServiceQuotaExceededExceptionError",
+    "ServiceQuotaExceededExceptionErrorDict",
+    "ServiceSoftwareOptions",
+    "ServiceSoftwareOptionsDict",
+    "ServiceVpcEndpoint",
+    "ServiceVpcEndpointDict",
+    "SnapshotOptions",
+    "SnapshotOptionsDict",
+    "SnapshotOptionsStatus",
+    "SnapshotOptionsStatusDict",
+    "SoftwareUpdateOptions",
+    "SoftwareUpdateOptionsDict",
+    "SoftwareUpdateOptionsStatus",
+    "SoftwareUpdateOptionsStatusDict",
+    "StartDomainMaintenanceResponse",
+    "StartDomainMaintenanceResponseDict",
+    "StartElasticsearchServiceSoftwareUpdateResponse",
+    "StartElasticsearchServiceSoftwareUpdateResponseDict",
+    "StartMigrationResponse",
+    "StartMigrationResponseDict",
+    "StartPipelineResponse",
+    "StartPipelineResponseDict",
+    "StartServiceSoftwareUpdateResponse",
+    "StartServiceSoftwareUpdateResponseDict",
+    "StopPipelineResponse",
+    "StopPipelineResponseDict",
+    "StorageType",
+    "StorageTypeDict",
+    "StorageTypeLimit",
+    "StorageTypeLimitDict",
+    "StreamBucketConfig",
+    "StreamBucketConfigDict",
+    "SwitchoverReplicationResponse",
+    "SwitchoverReplicationResponseDict",
+    "TagModel",
+    "TagModelDict",
+    "TagResourceRequest",
+    "TagResourceRequestDict",
+    "Tags201511Request",
+    "Tags201511RequestDict",
+    "Tags202111Request",
+    "Tags202111RequestDict",
+    "TagsRemoval201511Request",
+    "TagsRemoval201511RequestDict",
+    "TagsRemoval202111Request",
+    "TagsRemoval202111RequestDict",
+    "ThrottlingException",
+    "ThrottlingExceptionDict",
+    "ThrottlingExceptionError",
+    "ThrottlingExceptionErrorDict",
+    "TrafficPercents",
+    "TrafficPercentsDict",
+    "TrafficSplitOptions",
+    "TrafficSplitOptionsDict",
+    "TrafficSplitRequestOptions",
+    "TrafficSplitRequestOptionsDict",
+    "UntagResourceRequest",
+    "UntagResourceRequestDict",
+    "UpdateAccessPolicyRequest",
+    "UpdateAccessPolicyRequestDict",
+    "UpdateAccessPolicyResponse",
+    "UpdateAccessPolicyResponseDict",
+    "UpdateAccountSettingsRequest",
+    "UpdateAccountSettingsRequestDict",
+    "UpdateAccountSettingsResponse",
+    "UpdateAccountSettingsResponseDict",
+    "UpdateApplicationResponse",
+    "UpdateApplicationResponseDict",
+    "UpdateCloneResponse",
+    "UpdateCloneResponseDict",
+    "UpdateCollectionDetail",
+    "UpdateCollectionDetailDict",
+    "UpdateCollectionGroupDetail",
+    "UpdateCollectionGroupDetailDict",
+    "UpdateCollectionGroupRequest",
+    "UpdateCollectionGroupRequestDict",
+    "UpdateCollectionGroupResponse",
+    "UpdateCollectionGroupResponseDict",
+    "UpdateCollectionRequest",
+    "UpdateCollectionRequestDict",
+    "UpdateCollectionResponse",
+    "UpdateCollectionResponseDict",
+    "UpdateDataSourceResponse",
+    "UpdateDataSourceResponseDict",
+    "UpdateDirectQueryDataSourceResponse",
+    "UpdateDirectQueryDataSourceResponseDict",
+    "UpdateDomainConfigResponse",
+    "UpdateDomainConfigResponseDict",
+    "UpdateElasticsearchDomainConfigResponse",
+    "UpdateElasticsearchDomainConfigResponseDict",
+    "UpdateIamIdentityCenterConfigOptions",
+    "UpdateIamIdentityCenterConfigOptionsDict",
+    "UpdateIndexRequest",
+    "UpdateIndexRequestDict",
+    "UpdateIndexResponse",
+    "UpdateIndexResponseDict",
+    "UpdateLifecyclePolicyRequest",
+    "UpdateLifecyclePolicyRequestDict",
+    "UpdateLifecyclePolicyResponse",
+    "UpdateLifecyclePolicyResponseDict",
+    "UpdatePackageResponse",
+    "UpdatePackageResponseDict",
+    "UpdatePackageScopeResponse",
+    "UpdatePackageScopeResponseDict",
+    "UpdatePipelineResponse",
+    "UpdatePipelineResponseDict",
+    "UpdateScheduledActionResponse",
+    "UpdateScheduledActionResponseDict",
+    "UpdateSecurityConfigRequest",
+    "UpdateSecurityConfigRequestDict",
+    "UpdateSecurityConfigResponse",
+    "UpdateSecurityConfigResponseDict",
+    "UpdateSecurityPolicyRequest",
+    "UpdateSecurityPolicyRequestDict",
+    "UpdateSecurityPolicyResponse",
+    "UpdateSecurityPolicyResponseDict",
+    "UpdateVpcEndpointResponse",
+    "UpdateVpcEndpointResponseDict",
+    "UpgradeDomainResponse",
+    "UpgradeDomainResponseDict",
+    "UpgradeElasticsearchDomainResponse",
+    "UpgradeElasticsearchDomainResponseDict",
+    "UpgradeHistory",
+    "UpgradeHistoryDict",
+    "UpgradeStepItem",
+    "UpgradeStepItemDict",
+    "UseCaseStatus",
+    "UseCaseStatusDict",
+    "ValidatePipelineResponse",
+    "ValidatePipelineResponseDict",
+    "ValidationException",
+    "ValidationExceptionDict",
+    "ValidationExceptionError",
+    "ValidationExceptionErrorDict",
+    "ValidationFailure",
+    "ValidationFailureAmazonOpenSearchServiceEsApi",
+    "ValidationFailureAmazonOpenSearchServiceEsApiDict",
+    "ValidationFailureDict",
+    "ValidationMessage",
+    "ValidationMessageDict",
+    "VectorOptions",
+    "VectorOptionsDict",
+    "VersionStatus",
+    "VersionStatusDict",
+    "VpcAttachmentOptions",
+    "VpcAttachmentOptionsDict",
+    "VpcDerivedInfo",
+    "VpcDerivedInfoDict",
+    "VpcDerivedInfoStatus",
+    "VpcDerivedInfoStatusDict",
+    "VpcEndpoint",
+    "VpcEndpointAmazonOpenSearchServiceOpenSearchApi",
+    "VpcEndpointAmazonOpenSearchServiceOpenSearchApiDict",
+    "VpcEndpointDetail",
+    "VpcEndpointDetailDict",
+    "VpcEndpointDict",
+    "VpcEndpointError",
+    "VpcEndpointErrorDetail",
+    "VpcEndpointErrorDetailDict",
+    "VpcEndpointErrorDict",
+    "VpcEndpointSummary",
+    "VpcEndpointSummaryAmazonOpenSearchServiceOpenSearchApi",
+    "VpcEndpointSummaryAmazonOpenSearchServiceOpenSearchApiDict",
+    "VpcEndpointSummaryDict",
+    "VpcOptions",
+    "VpcOptionsAmazonOpenSearchServiceOsisApi",
+    "VpcOptionsAmazonOpenSearchServiceOsisApiDict",
+    "VpcOptionsDict",
+    "WindowStartTime",
+    "WindowStartTimeDict",
+    "WorkspaceConfigurationInput",
+    "WorkspaceConfigurationInputDict",
+    "ZoneAwarenessConfig",
+    "ZoneAwarenessConfigDict",
+]

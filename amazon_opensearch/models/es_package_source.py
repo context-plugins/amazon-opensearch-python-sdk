@@ -1,0 +1,19 @@
+from __future__ import annotations
+
+from pydantic import Field
+from typing_extensions import NotRequired, TypedDict
+
+from ..core import UNSET, Optional, SdkBaseModel
+
+
+class EsPackageSource(SdkBaseModel):
+    s3_bucket_name: Optional[str] = Field(default=UNSET, alias="S3BucketName")
+    """Name of the bucket containing the package."""
+
+    s3_key: Optional[str] = Field(default=UNSET, alias="S3Key")
+    """Key (file name) of the package."""
+
+
+class EsPackageSourceDict(TypedDict):
+    s3_bucket_name: NotRequired[str]
+    s3_key: NotRequired[str]
